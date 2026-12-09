@@ -8,15 +8,15 @@ body:
   hash: sha256:bd7d09db61e5a7a830c30f8883c60279e77405cf71b1648950ca79a65dae3500
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第四之三, id: KR6q0226_J_4c-juan-start, juan_n: 4c, jhead: 靈峰蕅益大師宗論卷第四之三}
-  - {type: 其他, offset: 0, content: 偶錄, id: KR6q0226_J_4c-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 梵室偶談, id: KR6q0226_J_4c-mulu-2, level: '2'}
-  - {type: 其他, offset: 6426, content: 偶書二則, id: KR6q0226_J_4c-mulu-3, level: '2'}
-  - {type: 其他, offset: 6575, content: 閱陽明全集畢偶書二則, id: KR6q0226_J_4c-mulu-4, level: '2'}
-  - {type: 其他, offset: 6954, content: 偶書二則, id: KR6q0226_J_4c-mulu-5, level: '2'}
-  - {type: 其他, offset: 7107, content: 山客問荅病起偶書, id: KR6q0226_J_4c-mulu-6, level: '2'}
-  - {type: 其他, offset: 7286, content: 解, id: KR6q0226_J_4c-mulu-7, level: '1'}
-  - {type: 其他, offset: 7287, content: 致知格物解, id: KR6q0226_J_4c-mulu-8, level: '2'}
-  - {type: 其他, offset: 7601, content: 藏性解難五則, id: KR6q0226_J_4c-mulu-9, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 偶錄, id: KR6q0226_J_4c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 梵室偶談, id: KR6q0226_J_4c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6426, content: 偶書二則, id: KR6q0226_J_4c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6575, content: 閱陽明全集畢偶書二則, id: KR6q0226_J_4c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6954, content: 偶書二則, id: KR6q0226_J_4c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7107, content: 山客問荅病起偶書, id: KR6q0226_J_4c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7286, content: 解, id: KR6q0226_J_4c-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7287, content: 致知格物解, id: KR6q0226_J_4c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7601, content: 藏性解難五則, id: KR6q0226_J_4c-mulu-9, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8042, content: 靈峰蕅益大師宗論卷第四之三終, id: KR6q0226_J_4c-juan-end, juan_n: 4c, jhead: 靈峰蕅益大師宗論卷第四之三終}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -26,4 +26,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:aedef55ad25f977b4a66a72fec9b95771a8ab5e6af63f3320fc6491278e8ce32
+hash: sha256:53334b8b08d9a1d9ab43d755edc8c734ecf6329dfcb39afe0126404860846058

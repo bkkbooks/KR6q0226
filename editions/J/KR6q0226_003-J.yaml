@@ -8,24 +8,24 @@ body:
   hash: sha256:c8e527af6ef17884acf4b79a3f6a55ad15103ffb79b16c1ffb4bce354a14c56f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第一之二, id: KR6q0226_J_1b-juan-start, juan_n: 1b, jhead: 靈峰蕅益大師宗論卷第一之二}
-  - {type: 其他, offset: 0, content: 願文二, id: KR6q0226_J_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 龍居禮大悲懺文, id: KR6q0226_J_1b-mulu-2, level: '2'}
-  - {type: 其他, offset: 390, content: 結壇持大悲咒偈, id: KR6q0226_J_1b-mulu-3, level: '2'}
-  - {type: 其他, offset: 497, content: 結壇持往生咒偈, id: KR6q0226_J_1b-mulu-4, level: '2'}
-  - {type: 其他, offset: 744, content: 結壇念佛回向文, id: KR6q0226_J_1b-mulu-5, level: '2'}
-  - {type: 其他, offset: 942, content: 結壇禮大悲懺文, id: KR6q0226_J_1b-mulu-6, level: '2'}
-  - {type: 其他, offset: 1144, content: 補總持疏, id: KR6q0226_J_1b-mulu-7, level: '2'}
-  - {type: 其他, offset: 1532, content: 為父母普求拯拔啟, id: KR6q0226_J_1b-mulu-8, level: '2'}
-  - {type: 其他, offset: 1797, content: 再禮金光明懺文, id: KR6q0226_J_1b-mulu-9, level: '2'}
-  - {type: 其他, offset: 2186, content: 結壇禮懺并回向補持咒文, id: KR6q0226_J_1b-mulu-10, level: '2'}
-  - {type: 其他, offset: 2554, content: 禮大悲懺願文, id: KR6q0226_J_1b-mulu-11, level: '2'}
-  - {type: 其他, offset: 3739, content: 禮淨土懺文, id: KR6q0226_J_1b-mulu-12, level: '2'}
-  - {type: 其他, offset: 3966, content: 西湖寺安居疏, id: KR6q0226_J_1b-mulu-13, level: '2'}
-  - {type: 其他, offset: 4255, content: 前安居日供鬮文, id: KR6q0226_J_1b-mulu-14, level: '2'}
-  - {type: 其他, offset: 5244, content: 自恣日拈鬮文, id: KR6q0226_J_1b-mulu-15, level: '2'}
-  - {type: 其他, offset: 5528, content: 禮淨土懺文, id: KR6q0226_J_1b-mulu-16, level: '2'}
-  - {type: 其他, offset: 5953, content: 禮金光明懺文, id: KR6q0226_J_1b-mulu-17, level: '2'}
-  - {type: 其他, offset: 6484, content: 講金光明懺告文, id: KR6q0226_J_1b-mulu-18, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 願文二, id: KR6q0226_J_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 龍居禮大悲懺文, id: KR6q0226_J_1b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 390, content: 結壇持大悲咒偈, id: KR6q0226_J_1b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 497, content: 結壇持往生咒偈, id: KR6q0226_J_1b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 744, content: 結壇念佛回向文, id: KR6q0226_J_1b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 942, content: 結壇禮大悲懺文, id: KR6q0226_J_1b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1144, content: 補總持疏, id: KR6q0226_J_1b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1532, content: 為父母普求拯拔啟, id: KR6q0226_J_1b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1797, content: 再禮金光明懺文, id: KR6q0226_J_1b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2186, content: 結壇禮懺并回向補持咒文, id: KR6q0226_J_1b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2554, content: 禮大悲懺願文, id: KR6q0226_J_1b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3739, content: 禮淨土懺文, id: KR6q0226_J_1b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3966, content: 西湖寺安居疏, id: KR6q0226_J_1b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4255, content: 前安居日供鬮文, id: KR6q0226_J_1b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5244, content: 自恣日拈鬮文, id: KR6q0226_J_1b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5528, content: 禮淨土懺文, id: KR6q0226_J_1b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5953, content: 禮金光明懺文, id: KR6q0226_J_1b-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6484, content: 講金光明懺告文, id: KR6q0226_J_1b-mulu-18, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7502, content: 靈峰蕅益大師宗論卷第一之二, id: KR6q0226_J_1b-juan-end, juan_n: 1b, jhead: 靈峰蕅益大師宗論卷第一之二}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -35,4 +35,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:ab05e80c5da58ebe8658966543cfda5a8d3f3135812faa1bc4dd81c3acecb06b
+hash: sha256:595421bcb516854904a8628eeb19158c1ebd1ca3cfe1d9d4ebd7f2042e82cd94

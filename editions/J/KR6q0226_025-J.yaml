@@ -8,32 +8,32 @@ body:
   hash: sha256:9c973a1e783bec0a471beedc82a9ac5909c36af7d23a4af53581d8c0c2651941
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第七之二, id: KR6q0226_J_7b-juan-start, juan_n: 7b, jhead: 靈峰蕅益大師宗論卷第七之二}
-  - {type: 其他, offset: 0, content: 題跋二, id: KR6q0226_J_7b-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 貝林師書大佛頂經跋, id: KR6q0226_J_7b-mulu-2, level: '2'}
-  - {type: 其他, offset: 148, content: 題玉浪施茶冊, id: KR6q0226_J_7b-mulu-3, level: '2'}
-  - {type: 其他, offset: 560, content: 憨大師書唐修雅法師聽法華經歌跋, id: KR6q0226_J_7b-mulu-4, level: '2'}
-  - {type: 其他, offset: 788, content: 十大礙行跋, id: KR6q0226_J_7b-mulu-5, level: '2'}
-  - {type: 其他, offset: 1026, content: 唐氏女繡金剛經跋, id: KR6q0226_J_7b-mulu-6, level: '2'}
-  - {type: 其他, offset: 1435, content: 去病公書大佛頂經跋, id: KR6q0226_J_7b-mulu-7, level: '2'}
-  - {type: 其他, offset: 1532, content: 四十八願卷跋, id: KR6q0226_J_7b-mulu-8, level: '2'}
-  - {type: 其他, offset: 2009, content: 張興公喬梓梅花詠借題, id: KR6q0226_J_7b-mulu-9, level: '2'}
-  - {type: 其他, offset: 2417, content: 法華會義自跋, id: KR6q0226_J_7b-mulu-10, level: '2'}
-  - {type: 其他, offset: 2680, content: 占察疏自跋, id: KR6q0226_J_7b-mulu-11, level: '2'}
-  - {type: 其他, offset: 2877, content: 菩薩戒本經箋要自跋, id: KR6q0226_J_7b-mulu-12, level: '2'}
-  - {type: 其他, offset: 3021, content: 金剛經跋, id: KR6q0226_J_7b-mulu-13, level: '2'}
-  - {type: 其他, offset: 3276, content: 題畫, id: KR6q0226_J_7b-mulu-14, level: '2'}
-  - {type: 其他, offset: 3356, content: 題邵石生集陶近體三則, id: KR6q0226_J_7b-mulu-15, level: '2'}
-  - {type: 其他, offset: 3611, content: 題鐵心橋冊, id: KR6q0226_J_7b-mulu-16, level: '2'}
-  - {type: 其他, offset: 3932, content: 題之菴凍雲圖, id: KR6q0226_J_7b-mulu-17, level: '2'}
-  - {type: 其他, offset: 4286, content: 恆正上座受持朱元介所書經跋, id: KR6q0226_J_7b-mulu-18, level: '2'}
-  - {type: 其他, offset: 4828, content: 題樂愚尊宿付囑朱本蓮十八高賢卷, id: KR6q0226_J_7b-mulu-19, level: '2'}
-  - {type: 其他, offset: 5064, content: 余一素居士楷書華嚴大典跋, id: KR6q0226_J_7b-mulu-20, level: '2'}
-  - {type: 其他, offset: 5406, content: 西有寱餘自跋, id: KR6q0226_J_7b-mulu-21, level: '2'}
-  - {type: 其他, offset: 5526, content: 較定宗鏡錄跋四則, id: KR6q0226_J_7b-mulu-22, level: '2'}
-  - {type: 其他, offset: 6490, content: 裂網疏自跋, id: KR6q0226_J_7b-mulu-23, level: '2'}
-  - {type: 其他, offset: 6868, content: 吳大年居士書法華經跋, id: KR6q0226_J_7b-mulu-24, level: '2'}
-  - {type: 其他, offset: 7037, content: 書吳孟開居士泊岸卷後, id: KR6q0226_J_7b-mulu-25, level: '2'}
-  - {type: 其他, offset: 7345, content: 書知足歌後, id: KR6q0226_J_7b-mulu-26, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 題跋二, id: KR6q0226_J_7b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 貝林師書大佛頂經跋, id: KR6q0226_J_7b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 148, content: 題玉浪施茶冊, id: KR6q0226_J_7b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 560, content: 憨大師書唐修雅法師聽法華經歌跋, id: KR6q0226_J_7b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 788, content: 十大礙行跋, id: KR6q0226_J_7b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1026, content: 唐氏女繡金剛經跋, id: KR6q0226_J_7b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1435, content: 去病公書大佛頂經跋, id: KR6q0226_J_7b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1532, content: 四十八願卷跋, id: KR6q0226_J_7b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2009, content: 張興公喬梓梅花詠借題, id: KR6q0226_J_7b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2417, content: 法華會義自跋, id: KR6q0226_J_7b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2680, content: 占察疏自跋, id: KR6q0226_J_7b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2877, content: 菩薩戒本經箋要自跋, id: KR6q0226_J_7b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3021, content: 金剛經跋, id: KR6q0226_J_7b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3276, content: 題畫, id: KR6q0226_J_7b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3356, content: 題邵石生集陶近體三則, id: KR6q0226_J_7b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3611, content: 題鐵心橋冊, id: KR6q0226_J_7b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3932, content: 題之菴凍雲圖, id: KR6q0226_J_7b-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4286, content: 恆正上座受持朱元介所書經跋, id: KR6q0226_J_7b-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4828, content: 題樂愚尊宿付囑朱本蓮十八高賢卷, id: KR6q0226_J_7b-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5064, content: 余一素居士楷書華嚴大典跋, id: KR6q0226_J_7b-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5406, content: 西有寱餘自跋, id: KR6q0226_J_7b-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5526, content: 較定宗鏡錄跋四則, id: KR6q0226_J_7b-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6490, content: 裂網疏自跋, id: KR6q0226_J_7b-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6868, content: 吳大年居士書法華經跋, id: KR6q0226_J_7b-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7037, content: 書吳孟開居士泊岸卷後, id: KR6q0226_J_7b-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7345, content: 書知足歌後, id: KR6q0226_J_7b-mulu-26, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7467, content: 靈峰蕅益大師宗論卷第七之二, id: KR6q0226_J_7b-juan-end, juan_n: 7b, jhead: 靈峰蕅益大師宗論卷第七之二}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -43,4 +43,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:5862ba49cb8849e36e0551e4604c5c2469110a1c66f029842003d56f23d0a6fb
+hash: sha256:b243d9cb3b210aa477ac882e269146c6d06ca649c906c409d3e590f17d4a76d9

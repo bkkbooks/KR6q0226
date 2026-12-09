@@ -8,43 +8,43 @@ body:
   hash: sha256:6e1deee1798ec9f6504d4a7b9c61960eed9384bb0b26cbb9f48b51b1313c38c5
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第七之一, id: KR6q0226_J_7a-juan-start, juan_n: 7a, jhead: 靈峰蕅益大師宗論卷第七之一}
-  - {type: 其他, offset: 8, content: 題跋一, id: KR6q0226_J_7a-mulu-1, level: '1'}
-  - {type: 其他, offset: 11, content: 題對峰禪師血書受戒文後, id: KR6q0226_J_7a-mulu-2, level: '2'}
-  - {type: 其他, offset: 213, content: 刻十二頭陀經跋, id: KR6q0226_J_7a-mulu-3, level: '2'}
-  - {type: 其他, offset: 331, content: 血書經品跋, id: KR6q0226_J_7a-mulu-4, level: '2'}
-  - {type: 其他, offset: 500, content: 水心持金剛經跋, id: KR6q0226_J_7a-mulu-5, level: '2'}
-  - {type: 其他, offset: 669, content: 刻較正梵網上下跋, id: KR6q0226_J_7a-mulu-6, level: '2'}
-  - {type: 其他, offset: 1045, content: 刻頭陀遺教與梵網同帙跋, id: KR6q0226_J_7a-mulu-7, level: '2'}
-  - {type: 其他, offset: 1431, content: 寄南開士血書法華經跋, id: KR6q0226_J_7a-mulu-8, level: '2'}
-  - {type: 其他, offset: 1756, content: 雲麓居士持金剛經跋, id: KR6q0226_J_7a-mulu-9, level: '2'}
-  - {type: 其他, offset: 2180, content: 白牛十頌自跋, id: KR6q0226_J_7a-mulu-10, level: '2'}
-  - {type: 其他, offset: 2295, content: 重定授菩薩戒法自跋, id: KR6q0226_J_7a-mulu-11, level: '2'}
-  - {type: 其他, offset: 2459, content: 梵網合註自跋, id: KR6q0226_J_7a-mulu-12, level: '2'}
-  - {type: 其他, offset: 2617, content: 積如開士刻般若照真論跋, id: KR6q0226_J_7a-mulu-13, level: '2'}
-  - {type: 其他, offset: 2859, content: 血書法華經跋, id: KR6q0226_J_7a-mulu-14, level: '2'}
-  - {type: 其他, offset: 3075, content: 蘊謙書法華經跋, id: KR6q0226_J_7a-mulu-15, level: '2'}
-  - {type: 其他, offset: 3500, content: 願彌血書法華經跋, id: KR6q0226_J_7a-mulu-16, level: '2'}
-  - {type: 其他, offset: 3660, content: 達權書法華經跋, id: KR6q0226_J_7a-mulu-17, level: '2'}
-  - {type: 其他, offset: 3899, content: 三學血書華嚴經跋, id: KR6q0226_J_7a-mulu-18, level: '2'}
-  - {type: 其他, offset: 4243, content: 法華綸貫自跋, id: KR6q0226_J_7a-mulu-19, level: '2'}
-  - {type: 其他, offset: 4348, content: 妙玄節要自跋, id: KR6q0226_J_7a-mulu-20, level: '2'}
-  - {type: 其他, offset: 4517, content: 題若水關主手卷, id: KR6q0226_J_7a-mulu-21, level: '2'}
-  - {type: 其他, offset: 4821, content: 題至孝回春傳, id: KR6q0226_J_7a-mulu-22, level: '2'}
-  - {type: 其他, offset: 4945, content: 題獨省編, id: KR6q0226_J_7a-mulu-23, level: '2'}
-  - {type: 其他, offset: 5148, content: 觀泉開士血書法華經跋, id: KR6q0226_J_7a-mulu-24, level: '2'}
-  - {type: 其他, offset: 5333, content: 蓮洲書佛頂經跋, id: KR6q0226_J_7a-mulu-25, level: '2'}
-  - {type: 其他, offset: 5580, content: 題靈異雜錄, id: KR6q0226_J_7a-mulu-26, level: '2'}
-  - {type: 其他, offset: 5752, content: 搉古題辭, id: KR6q0226_J_7a-mulu-27, level: '2'}
-  - {type: 其他, offset: 5856, content: 毘舍浮佛偈跋, id: KR6q0226_J_7a-mulu-28, level: '2'}
-  - {type: 其他, offset: 6041, content: 血書金剛經跋, id: KR6q0226_J_7a-mulu-29, level: '2'}
-  - {type: 其他, offset: 6145, content: 題牧牛圖, id: KR6q0226_J_7a-mulu-30, level: '2'}
-  - {type: 其他, offset: 6240, content: 重刻三頌自跋, id: KR6q0226_J_7a-mulu-31, level: '2'}
-  - {type: 其他, offset: 6386, content: 性學開蒙自跋, id: KR6q0226_J_7a-mulu-32, level: '2'}
-  - {type: 其他, offset: 6708, content: 遺教解自跋, id: KR6q0226_J_7a-mulu-33, level: '2'}
-  - {type: 其他, offset: 6830, content: 彌陀要解自跋, id: KR6q0226_J_7a-mulu-34, level: '2'}
-  - {type: 其他, offset: 7030, content: 周易禪解自跋, id: KR6q0226_J_7a-mulu-35, level: '2'}
-  - {type: 其他, offset: 7235, content: 唯識心要自跋, id: KR6q0226_J_7a-mulu-36, level: '2'}
-  - {type: 其他, offset: 7719, content: 書慈濟法友托缽養母序後, id: KR6q0226_J_7a-mulu-37, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 題跋一, id: KR6q0226_J_7a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11, content: 題對峰禪師血書受戒文後, id: KR6q0226_J_7a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 213, content: 刻十二頭陀經跋, id: KR6q0226_J_7a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 331, content: 血書經品跋, id: KR6q0226_J_7a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 500, content: 水心持金剛經跋, id: KR6q0226_J_7a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 669, content: 刻較正梵網上下跋, id: KR6q0226_J_7a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1045, content: 刻頭陀遺教與梵網同帙跋, id: KR6q0226_J_7a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1431, content: 寄南開士血書法華經跋, id: KR6q0226_J_7a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1756, content: 雲麓居士持金剛經跋, id: KR6q0226_J_7a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2180, content: 白牛十頌自跋, id: KR6q0226_J_7a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2295, content: 重定授菩薩戒法自跋, id: KR6q0226_J_7a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2459, content: 梵網合註自跋, id: KR6q0226_J_7a-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2617, content: 積如開士刻般若照真論跋, id: KR6q0226_J_7a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2859, content: 血書法華經跋, id: KR6q0226_J_7a-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3075, content: 蘊謙書法華經跋, id: KR6q0226_J_7a-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3500, content: 願彌血書法華經跋, id: KR6q0226_J_7a-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3660, content: 達權書法華經跋, id: KR6q0226_J_7a-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3899, content: 三學血書華嚴經跋, id: KR6q0226_J_7a-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4243, content: 法華綸貫自跋, id: KR6q0226_J_7a-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4348, content: 妙玄節要自跋, id: KR6q0226_J_7a-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4517, content: 題若水關主手卷, id: KR6q0226_J_7a-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4821, content: 題至孝回春傳, id: KR6q0226_J_7a-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4945, content: 題獨省編, id: KR6q0226_J_7a-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5148, content: 觀泉開士血書法華經跋, id: KR6q0226_J_7a-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5333, content: 蓮洲書佛頂經跋, id: KR6q0226_J_7a-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5580, content: 題靈異雜錄, id: KR6q0226_J_7a-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5752, content: 搉古題辭, id: KR6q0226_J_7a-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5856, content: 毘舍浮佛偈跋, id: KR6q0226_J_7a-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6041, content: 血書金剛經跋, id: KR6q0226_J_7a-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6145, content: 題牧牛圖, id: KR6q0226_J_7a-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6240, content: 重刻三頌自跋, id: KR6q0226_J_7a-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6386, content: 性學開蒙自跋, id: KR6q0226_J_7a-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6708, content: 遺教解自跋, id: KR6q0226_J_7a-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6830, content: 彌陀要解自跋, id: KR6q0226_J_7a-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7030, content: 周易禪解自跋, id: KR6q0226_J_7a-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7235, content: 唯識心要自跋, id: KR6q0226_J_7a-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7719, content: 書慈濟法友托缽養母序後, id: KR6q0226_J_7a-mulu-37, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8023, content: 靈峰蕅益大師宗論卷第七之一, id: KR6q0226_J_7a-juan-end, juan_n: 7a, jhead: 靈峰蕅益大師宗論卷第七之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -54,4 +54,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:cf44778b7a6aa83e72332e0960041904f225ae2e474258c5f491b9df72c3f445
+hash: sha256:a0d1513ca974ebedeabf566b7cd7f3e986d381892863b99b9982060dd332d19c

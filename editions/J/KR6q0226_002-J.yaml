@@ -8,28 +8,28 @@ body:
   hash: sha256:08bb85b22cf80bfb9163c75b291755ccda33cb67c12e89c16ec7f2e3f25975ba
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰藕益大師宗論卷第一之一, id: KR6q0226_J_1a-juan-start, juan_n: 1a, jhead: 靈峰藕益大師宗論卷第一之一}
-  - {type: 其他, offset: 8, content: 願文一, id: KR6q0226_J_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 11, content: 四十八願, id: KR6q0226_J_1a-mulu-2, level: '2'}
-  - {type: 其他, offset: 1817, content: 受菩薩戒誓文, id: KR6q0226_J_1a-mulu-3, level: '2'}
-  - {type: 其他, offset: 2034, content: 刺血書經願文, id: KR6q0226_J_1a-mulu-4, level: '2'}
-  - {type: 其他, offset: 2201, content: 書佛名經回向文, id: KR6q0226_J_1a-mulu-5, level: '2'}
-  - {type: 其他, offset: 2366, content: 為雪航楫公講律刺血書願文, id: KR6q0226_J_1a-mulu-6, level: '2'}
-  - {type: 其他, offset: 2788, content: 持咒先白文, id: KR6q0226_J_1a-mulu-7, level: '2'}
-  - {type: 其他, offset: 2902, content: 禮大報恩塔偈, id: KR6q0226_J_1a-mulu-8, level: '2'}
-  - {type: 其他, offset: 3126, content: 為母三周求拔濟啟, id: KR6q0226_J_1a-mulu-9, level: '2'}
-  - {type: 其他, offset: 3350, content: 為母發願回向文, id: KR6q0226_J_1a-mulu-10, level: '2'}
-  - {type: 其他, offset: 4083, content: 持準提咒願文, id: KR6q0226_J_1a-mulu-11, level: '2'}
-  - {type: 其他, offset: 4328, content: 禮大悲銅殿偈, id: KR6q0226_J_1a-mulu-12, level: '2'}
-  - {type: 其他, offset: 4586, content: 起咒文, id: KR6q0226_J_1a-mulu-13, level: '2'}
-  - {type: 其他, offset: 4736, content: 己巳除夕白三寶文, id: KR6q0226_J_1a-mulu-14, level: '2'}
-  - {type: 其他, offset: 4978, content: 閱律禮懺總別二疏, id: KR6q0226_J_1a-mulu-15, level: '2'}
-  - {type: 其他, offset: 5719, content: 安居論律告文, id: KR6q0226_J_1a-mulu-16, level: '2'}
-  - {type: 其他, offset: 6022, content: 為母四周願文, id: KR6q0226_J_1a-mulu-17, level: '2'}
-  - {type: 其他, offset: 6423, content: 為父十二周年求薦拔啟, id: KR6q0226_J_1a-mulu-18, level: '2'}
-  - {type: 其他, offset: 6543, content: 結壇水齋持大悲咒願文, id: KR6q0226_J_1a-mulu-19, level: '2'}
-  - {type: 其他, offset: 6954, content: 為父回向文, id: KR6q0226_J_1a-mulu-20, level: '2'}
-  - {type: 其他, offset: 7161, content: 楞嚴壇起咒及回向二偈, id: KR6q0226_J_1a-mulu-21, level: '2'}
-  - {type: 其他, offset: 7533, content: 續持回向偈, id: KR6q0226_J_1a-mulu-22, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 願文一, id: KR6q0226_J_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11, content: 四十八願, id: KR6q0226_J_1a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1817, content: 受菩薩戒誓文, id: KR6q0226_J_1a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2034, content: 刺血書經願文, id: KR6q0226_J_1a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2201, content: 書佛名經回向文, id: KR6q0226_J_1a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2366, content: 為雪航楫公講律刺血書願文, id: KR6q0226_J_1a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2788, content: 持咒先白文, id: KR6q0226_J_1a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2902, content: 禮大報恩塔偈, id: KR6q0226_J_1a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3126, content: 為母三周求拔濟啟, id: KR6q0226_J_1a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3350, content: 為母發願回向文, id: KR6q0226_J_1a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4083, content: 持準提咒願文, id: KR6q0226_J_1a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4328, content: 禮大悲銅殿偈, id: KR6q0226_J_1a-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4586, content: 起咒文, id: KR6q0226_J_1a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4736, content: 己巳除夕白三寶文, id: KR6q0226_J_1a-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4978, content: 閱律禮懺總別二疏, id: KR6q0226_J_1a-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5719, content: 安居論律告文, id: KR6q0226_J_1a-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6022, content: 為母四周願文, id: KR6q0226_J_1a-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6423, content: 為父十二周年求薦拔啟, id: KR6q0226_J_1a-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6543, content: 結壇水齋持大悲咒願文, id: KR6q0226_J_1a-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6954, content: 為父回向文, id: KR6q0226_J_1a-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7161, content: 楞嚴壇起咒及回向二偈, id: KR6q0226_J_1a-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7533, content: 續持回向偈, id: KR6q0226_J_1a-mulu-22, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7798, content: 靈峰蕅益大師宗論卷第一之一, id: KR6q0226_J_1a-juan-end, juan_n: 1a, jhead: 靈峰蕅益大師宗論卷第一之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -39,4 +39,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:cb429db3dc0ed21bfa35fd5c6c36cdefdd09697d158a568b498048123fbde418
+hash: sha256:17f90bb0c42fad575b552ba65a6a8afef25434c16971c169d80f844bd3af7ade

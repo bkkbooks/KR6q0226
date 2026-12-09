@@ -8,20 +8,20 @@ body:
   hash: sha256:4f02464c51a2fbe2f5b165245a81e29a3cdacfcf1b58e6ad1a20f7cb7032edbc
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第八之二, id: KR6q0226_J_8b-juan-start, juan_n: 8b, jhead: 靈峰蕅益大師宗論卷第八之二}
-  - {type: 序, offset: 0, content: 壽序, id: KR6q0226_J_8b-mulu-1, level: '1'}
-  - {type: 序, offset: 2, content: 壽延壽院新伊法師六秩序, id: KR6q0226_J_8b-mulu-2, level: '2'}
-  - {type: 序, offset: 581, content: 壽莊母道昭優婆夷蘇碩人八秩序, id: KR6q0226_J_8b-mulu-3, level: '2'}
-  - {type: 序, offset: 1061, content: 壽陳旻昭居士六秩序, id: KR6q0226_J_8b-mulu-4, level: '2'}
-  - {type: 序, offset: 1971, content: 壽張幼仁五秩序, id: KR6q0226_J_8b-mulu-5, level: '2'}
-  - {type: 序, offset: 2206, content: 壽優婆夷馬母宋太碩人七秩序, id: KR6q0226_J_8b-mulu-6, level: '2'}
-  - {type: 序, offset: 2624, content: 壽車母牛碩人八秩暨次公居士六秩序, id: KR6q0226_J_8b-mulu-7, level: '2'}
-  - {type: 其他, offset: 2970, content: 樂如法姪四十壽語, id: KR6q0226_J_8b-mulu-8, level: '2'}
-  - {type: 序, offset: 3314, content: 祝沈母張碩人節壽序, id: KR6q0226_J_8b-mulu-9, level: '2'}
-  - {type: 序, offset: 3755, content: 壽姚廣若居士三秩序, id: KR6q0226_J_8b-mulu-10, level: '2'}
-  - {type: 序, offset: 4030, content: 壽新伊大法師七秩序, id: KR6q0226_J_8b-mulu-11, level: '2'}
-  - {type: 序, offset: 4311, content: 達源禪宿六秩壽序, id: KR6q0226_J_8b-mulu-12, level: '2'}
-  - {type: 序, offset: 4603, content: 白法老尊宿八秩壽序, id: KR6q0226_J_8b-mulu-13, level: '2'}
-  - {type: 序, offset: 5431, content: 預祝乾明公六十壽序, id: KR6q0226_J_8b-mulu-14, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 壽序, id: KR6q0226_J_8b-mulu-1, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2, content: 壽延壽院新伊法師六秩序, id: KR6q0226_J_8b-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 581, content: 壽莊母道昭優婆夷蘇碩人八秩序, id: KR6q0226_J_8b-mulu-3, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1061, content: 壽陳旻昭居士六秩序, id: KR6q0226_J_8b-mulu-4, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1971, content: 壽張幼仁五秩序, id: KR6q0226_J_8b-mulu-5, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2206, content: 壽優婆夷馬母宋太碩人七秩序, id: KR6q0226_J_8b-mulu-6, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2624, content: 壽車母牛碩人八秩暨次公居士六秩序, id: KR6q0226_J_8b-mulu-7, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2970, content: 樂如法姪四十壽語, id: KR6q0226_J_8b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3314, content: 祝沈母張碩人節壽序, id: KR6q0226_J_8b-mulu-9, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3755, content: 壽姚廣若居士三秩序, id: KR6q0226_J_8b-mulu-10, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4030, content: 壽新伊大法師七秩序, id: KR6q0226_J_8b-mulu-11, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4311, content: 達源禪宿六秩壽序, id: KR6q0226_J_8b-mulu-12, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4603, content: 白法老尊宿八秩壽序, id: KR6q0226_J_8b-mulu-13, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5431, content: 預祝乾明公六十壽序, id: KR6q0226_J_8b-mulu-14, level: '2', mulu_type: 序}
   - {type: 'cbeta:juan-end', offset: 6080, content: 靈峰蕅益大師宗論卷第八之二, id: KR6q0226_J_8b-juan-end, juan_n: 8b, jhead: 靈峰蕅益大師宗論卷第八之二}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -31,4 +31,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:cea910b661073d38b7c6a4f936b08674922d9ce2da9e7d591154d2ddc5d1fa57
+hash: sha256:ddc96150d9f2feef4f69f5dac1cb7ce8230709cd3b20be9a757998c15599132b

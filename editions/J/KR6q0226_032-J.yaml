@@ -8,34 +8,34 @@ body:
   hash: sha256:3146cd42a41919b3a232a33264442e9119b93372d3ceff6b7b1152dcee8d4c12
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第九之二, id: KR6q0226_J_9b-juan-start, juan_n: 9b, jhead: 靈峰蕅益大師宗論卷第九之二}
-  - {type: 其他, offset: 0, content: 頌二, id: KR6q0226_J_9b-mulu-1, level: '1'}
-  - {type: 其他, offset: 2, content: 白牛十頌, id: KR6q0226_J_9b-mulu-2, level: '2'}
-  - {type: 其他, offset: 920, content: 頌仰荅高峰大師六問六首, id: KR6q0226_J_9b-mulu-3, level: '2'}
-  - {type: 其他, offset: 1355, content: 三觀蓮華頌, id: KR6q0226_J_9b-mulu-4, level: '2'}
-  - {type: 其他, offset: 1528, content: 北天目靈峰寺二十景頌, id: KR6q0226_J_9b-mulu-5, level: '2'}
-  - {type: 其他, offset: 2667, content: 自頌法華堂問荅六首, id: KR6q0226_J_9b-mulu-6, level: '2'}
-  - {type: 其他, offset: 2955, content: 自頌除夕問荅二十首, id: KR6q0226_J_9b-mulu-7, level: '2'}
-  - {type: 其他, offset: 3752, content: 頌荅如母問二首, id: KR6q0226_J_9b-mulu-8, level: '2'}
-  - {type: 其他, offset: 3895, content: 禮舍利塔頌, id: KR6q0226_J_9b-mulu-9, level: '2'}
-  - {type: 其他, offset: 4004, content: 銘, id: KR6q0226_J_9b-mulu-10, level: '1'}
-  - {type: 其他, offset: 4005, content: 梵網室銘, id: KR6q0226_J_9b-mulu-11, level: '2'}
-  - {type: 其他, offset: 4079, content: 德林座右銘, id: KR6q0226_J_9b-mulu-12, level: '2'}
-  - {type: 其他, offset: 4153, content: 淨社銘, id: KR6q0226_J_9b-mulu-13, level: '2'}
-  - {type: 其他, offset: 4172, content: 杖銘四首, id: KR6q0226_J_9b-mulu-14, level: '2'}
-  - {type: 其他, offset: 4308, content: 淨信堂銘, id: KR6q0226_J_9b-mulu-15, level: '2'}
-  - {type: 其他, offset: 4376, content: 梵網室銘, id: KR6q0226_J_9b-mulu-16, level: '2'}
-  - {type: 其他, offset: 4444, content: 方竹杖銘四首, id: KR6q0226_J_9b-mulu-17, level: '2'}
-  - {type: 其他, offset: 4539, content: 拄杖銘, id: KR6q0226_J_9b-mulu-18, level: '2'}
-  - {type: 其他, offset: 4578, content: 箸銘三首, id: KR6q0226_J_9b-mulu-19, level: '2'}
-  - {type: 其他, offset: 4622, content: 王學古座右銘, id: KR6q0226_J_9b-mulu-20, level: '2'}
-  - {type: 其他, offset: 4748, content: 四無量心銘四首, id: KR6q0226_J_9b-mulu-21, level: '2'}
-  - {type: 其他, offset: 4911, content: 妙嚴室銘為庸庵作, id: KR6q0226_J_9b-mulu-22, level: '2'}
-  - {type: 其他, offset: 4951, content: 戒心戒方銘, id: KR6q0226_J_9b-mulu-23, level: '2'}
-  - {type: 其他, offset: 4992, content: 艮六居銘, id: KR6q0226_J_9b-mulu-24, level: '2'}
-  - {type: 其他, offset: 5052, content: 箴, id: KR6q0226_J_9b-mulu-25, level: '1'}
-  - {type: 其他, offset: 5053, content: 止觀十二事箴, id: KR6q0226_J_9b-mulu-26, level: '2'}
-  - {type: 其他, offset: 5269, content: 詞, id: KR6q0226_J_9b-mulu-27, level: '1'}
-  - {type: 其他, offset: 5270, content: 祈雨詞, id: KR6q0226_J_9b-mulu-28, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 頌二, id: KR6q0226_J_9b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2, content: 白牛十頌, id: KR6q0226_J_9b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 920, content: 頌仰荅高峰大師六問六首, id: KR6q0226_J_9b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1355, content: 三觀蓮華頌, id: KR6q0226_J_9b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1528, content: 北天目靈峰寺二十景頌, id: KR6q0226_J_9b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2667, content: 自頌法華堂問荅六首, id: KR6q0226_J_9b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2955, content: 自頌除夕問荅二十首, id: KR6q0226_J_9b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3752, content: 頌荅如母問二首, id: KR6q0226_J_9b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3895, content: 禮舍利塔頌, id: KR6q0226_J_9b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4004, content: 銘, id: KR6q0226_J_9b-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4005, content: 梵網室銘, id: KR6q0226_J_9b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4079, content: 德林座右銘, id: KR6q0226_J_9b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4153, content: 淨社銘, id: KR6q0226_J_9b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4172, content: 杖銘四首, id: KR6q0226_J_9b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4308, content: 淨信堂銘, id: KR6q0226_J_9b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4376, content: 梵網室銘, id: KR6q0226_J_9b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4444, content: 方竹杖銘四首, id: KR6q0226_J_9b-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4539, content: 拄杖銘, id: KR6q0226_J_9b-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4578, content: 箸銘三首, id: KR6q0226_J_9b-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4622, content: 王學古座右銘, id: KR6q0226_J_9b-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4748, content: 四無量心銘四首, id: KR6q0226_J_9b-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4911, content: 妙嚴室銘為庸庵作, id: KR6q0226_J_9b-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4951, content: 戒心戒方銘, id: KR6q0226_J_9b-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4992, content: 艮六居銘, id: KR6q0226_J_9b-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5052, content: 箴, id: KR6q0226_J_9b-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5053, content: 止觀十二事箴, id: KR6q0226_J_9b-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5269, content: 詞, id: KR6q0226_J_9b-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5270, content: 祈雨詞, id: KR6q0226_J_9b-mulu-28, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5427, content: 靈峰蕅益大師宗論卷第九之二, id: KR6q0226_J_9b-juan-end, juan_n: 9b, jhead: 靈峰蕅益大師宗論卷第九之二}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -45,4 +45,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:78d3ed01ab24b0dc0be0322026cedcc425d25c6ffb337ee748d3b65d9c8af222
+hash: sha256:bd11b6fd3a58b09684915491ea4200312f11ec2702482a940b9bd1c46244723a

@@ -8,21 +8,21 @@ body:
   hash: sha256:feb1da2368e0294dc919d2dcd1214bb4e4323276f6181e6e5fde001aeddeff3b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第六之二, id: KR6q0226_J_6b-juan-start, juan_n: 6b, jhead: 靈峰蕅益大師宗論卷第六之二}
-  - {type: 序, offset: 0, content: 序二, id: KR6q0226_J_6b-mulu-1, level: '1'}
-  - {type: 序, offset: 2, content: 梵網合註自序, id: KR6q0226_J_6b-mulu-2, level: '2'}
-  - {type: 序, offset: 535, content: 讚禮地藏菩薩懺願儀後自序, id: KR6q0226_J_6b-mulu-3, level: '2'}
-  - {type: 序, offset: 886, content: 安居止觀山房序, id: KR6q0226_J_6b-mulu-4, level: '2'}
-  - {type: 序, offset: 1472, content: 絕餘編自序, id: KR6q0226_J_6b-mulu-5, level: '2'}
-  - {type: 序, offset: 1607, content: 勸持大佛頂經序, id: KR6q0226_J_6b-mulu-6, level: '2'}
-  - {type: 其他, offset: 2022, content: 勸持梵網心地品, id: KR6q0226_J_6b-mulu-7, level: '2'}
-  - {type: 序, offset: 2288, content: 化持大佛頂神咒序, id: KR6q0226_J_6b-mulu-8, level: '2'}
-  - {type: 序, offset: 2552, content: 周易禪解自序, id: KR6q0226_J_6b-mulu-9, level: '2'}
-  - {type: 序, offset: 3158, content: 大佛頂經玄文後自序, id: KR6q0226_J_6b-mulu-10, level: '2'}
-  - {type: 序, offset: 3617, content: 悅初開士千人放生社序, id: KR6q0226_J_6b-mulu-11, level: '2'}
-  - {type: 序, offset: 3926, content: 贈衍如兄序, id: KR6q0226_J_6b-mulu-12, level: '2'}
-  - {type: 序, offset: 4348, content: 贈純如兄序, id: KR6q0226_J_6b-mulu-13, level: '2'}
-  - {type: 序, offset: 5126, content: 刻惺谷禪師筆語序, id: KR6q0226_J_6b-mulu-14, level: '2'}
-  - {type: 序, offset: 5427, content: 閩遊集自序, id: KR6q0226_J_6b-mulu-15, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 序二, id: KR6q0226_J_6b-mulu-1, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2, content: 梵網合註自序, id: KR6q0226_J_6b-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 535, content: 讚禮地藏菩薩懺願儀後自序, id: KR6q0226_J_6b-mulu-3, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 886, content: 安居止觀山房序, id: KR6q0226_J_6b-mulu-4, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1472, content: 絕餘編自序, id: KR6q0226_J_6b-mulu-5, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1607, content: 勸持大佛頂經序, id: KR6q0226_J_6b-mulu-6, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2022, content: 勸持梵網心地品, id: KR6q0226_J_6b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2288, content: 化持大佛頂神咒序, id: KR6q0226_J_6b-mulu-8, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2552, content: 周易禪解自序, id: KR6q0226_J_6b-mulu-9, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3158, content: 大佛頂經玄文後自序, id: KR6q0226_J_6b-mulu-10, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3617, content: 悅初開士千人放生社序, id: KR6q0226_J_6b-mulu-11, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3926, content: 贈衍如兄序, id: KR6q0226_J_6b-mulu-12, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4348, content: 贈純如兄序, id: KR6q0226_J_6b-mulu-13, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5126, content: 刻惺谷禪師筆語序, id: KR6q0226_J_6b-mulu-14, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5427, content: 閩遊集自序, id: KR6q0226_J_6b-mulu-15, level: '2', mulu_type: 序}
   - {type: 'cbeta:juan-end', offset: 5563, content: 靈峰蕅益大師宗論卷第六之二, id: KR6q0226_J_6b-juan-end, juan_n: 6b, jhead: 靈峰蕅益大師宗論卷第六之二}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -32,4 +32,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:ab5fd92ed305c600695d60c797acbdf919b2e5eb7bdf33da14930a7153e4d253
+hash: sha256:7b147c08d026be0cb114d85fd74df01447f6a4a74c28215d9825f70587375f91

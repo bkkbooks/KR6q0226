@@ -8,28 +8,28 @@ body:
   hash: sha256:0b0f9c996cfd4cb400cfcfff261ee3f6ecdd7a2b283d48b9aaed5e2dea217aee
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第四之二, id: KR6q0226_J_4b-juan-start, juan_n: 4b, jhead: 靈峰蕅益大師宗論卷第四之二}
-  - {type: 其他, offset: 0, content: 說, id: KR6q0226_J_4b-mulu-1, level: '1'}
-  - {type: 其他, offset: 1, content: 作法說, id: KR6q0226_J_4b-mulu-2, level: '2'}
-  - {type: 其他, offset: 394, content: 妙安說, id: KR6q0226_J_4b-mulu-3, level: '2'}
-  - {type: 其他, offset: 1055, content: 謙光說, id: KR6q0226_J_4b-mulu-4, level: '2'}
-  - {type: 其他, offset: 1345, content: 孝聞說, id: KR6q0226_J_4b-mulu-5, level: '2'}
-  - {type: 其他, offset: 1623, content: 洗心說, id: KR6q0226_J_4b-mulu-6, level: '2'}
-  - {type: 其他, offset: 2340, content: 慈濟說, id: KR6q0226_J_4b-mulu-7, level: '2'}
-  - {type: 其他, offset: 2606, content: 念佛三昧說, id: KR6q0226_J_4b-mulu-8, level: '2'}
-  - {type: 其他, offset: 3138, content: 孕蓮說, id: KR6q0226_J_4b-mulu-9, level: '2'}
-  - {type: 其他, offset: 3480, content: 陳子法名真朗法號自昭說, id: KR6q0226_J_4b-mulu-10, level: '2'}
-  - {type: 其他, offset: 3751, content: 法器說, id: KR6q0226_J_4b-mulu-11, level: '2'}
-  - {type: 其他, offset: 4276, content: 聖學說, id: KR6q0226_J_4b-mulu-12, level: '2'}
-  - {type: 其他, offset: 4840, content: 文最說, id: KR6q0226_J_4b-mulu-13, level: '2'}
-  - {type: 其他, offset: 5159, content: 藏野說, id: KR6q0226_J_4b-mulu-14, level: '2'}
-  - {type: 其他, offset: 5385, content: 恥菴說, id: KR6q0226_J_4b-mulu-15, level: '2'}
-  - {type: 其他, offset: 5589, content: 柴立說, id: KR6q0226_J_4b-mulu-16, level: '2'}
-  - {type: 其他, offset: 5982, content: 茶毘說, id: KR6q0226_J_4b-mulu-17, level: '2'}
-  - {type: 其他, offset: 6234, content: 持名念佛歷九品淨四土說, id: KR6q0226_J_4b-mulu-18, level: '2'}
-  - {type: 其他, offset: 6901, content: 文, id: KR6q0226_J_4b-mulu-19, level: '1'}
-  - {type: 其他, offset: 6902, content: 戒婬文, id: KR6q0226_J_4b-mulu-20, level: '2'}
-  - {type: 其他, offset: 7285, content: 勸戒殺文, id: KR6q0226_J_4b-mulu-21, level: '2'}
-  - {type: 其他, offset: 7858, content: 惠應寺放生社普勸戒殺念佛文, id: KR6q0226_J_4b-mulu-22, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 說, id: KR6q0226_J_4b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1, content: 作法說, id: KR6q0226_J_4b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 394, content: 妙安說, id: KR6q0226_J_4b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1055, content: 謙光說, id: KR6q0226_J_4b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1345, content: 孝聞說, id: KR6q0226_J_4b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1623, content: 洗心說, id: KR6q0226_J_4b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2340, content: 慈濟說, id: KR6q0226_J_4b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2606, content: 念佛三昧說, id: KR6q0226_J_4b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3138, content: 孕蓮說, id: KR6q0226_J_4b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3480, content: 陳子法名真朗法號自昭說, id: KR6q0226_J_4b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3751, content: 法器說, id: KR6q0226_J_4b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4276, content: 聖學說, id: KR6q0226_J_4b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4840, content: 文最說, id: KR6q0226_J_4b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5159, content: 藏野說, id: KR6q0226_J_4b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5385, content: 恥菴說, id: KR6q0226_J_4b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5589, content: 柴立說, id: KR6q0226_J_4b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5982, content: 茶毘說, id: KR6q0226_J_4b-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6234, content: 持名念佛歷九品淨四土說, id: KR6q0226_J_4b-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6901, content: 文, id: KR6q0226_J_4b-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6902, content: 戒婬文, id: KR6q0226_J_4b-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7285, content: 勸戒殺文, id: KR6q0226_J_4b-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7858, content: 惠應寺放生社普勸戒殺念佛文, id: KR6q0226_J_4b-mulu-22, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8147, content: 靈峰蕅益大師宗論卷第四之二, id: KR6q0226_J_4b-juan-end, juan_n: 4b, jhead: 靈峰蕅益大師宗論卷第四之二}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -39,4 +39,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:d9c236053f8cc85519d6f79f3928dd2d8cfdc34b5dac3bd4f330ec65192bc7cb
+hash: sha256:d7dc92f54f719d0532fcc719e4ce5f8b0770f56815212654d879785352ab7162

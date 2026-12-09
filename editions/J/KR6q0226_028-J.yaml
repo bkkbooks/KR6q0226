@@ -8,18 +8,18 @@ body:
   hash: sha256:ceda31706a8878c28cfafe86576ceb3ca70325a88fafb9e3d7d6a156eda95c2e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第八之一, id: KR6q0226_J_8a-juan-start, juan_n: 8a, jhead: 靈峰蕅益大師宗論卷第八之一}
-  - {type: 其他, offset: 8, content: 傳, id: KR6q0226_J_8a-mulu-1, level: '1'}
-  - {type: 其他, offset: 9, content: 瑞光了一源禪師傳, id: KR6q0226_J_8a-mulu-2, level: '2'}
-  - {type: 其他, offset: 464, content: 武林萬安雲禪師往生傳, id: KR6q0226_J_8a-mulu-3, level: '2'}
-  - {type: 其他, offset: 709, content: 吳興智福優婆夷往生傳, id: KR6q0226_J_8a-mulu-4, level: '2'}
-  - {type: 其他, offset: 1119, content: 松陵鑒空寧禪師傳, id: KR6q0226_J_8a-mulu-5, level: '2'}
-  - {type: 其他, offset: 1747, content: 璧如惺谷二友合傳, id: KR6q0226_J_8a-mulu-6, level: '2'}
-  - {type: 其他, offset: 3833, content: 誦帚師往生傳, id: KR6q0226_J_8a-mulu-7, level: '2'}
-  - {type: 其他, offset: 4629, content: 自觀印闍梨傳, id: KR6q0226_J_8a-mulu-8, level: '2'}
-  - {type: 其他, offset: 5419, content: 妙圓尊者往生傳, id: KR6q0226_J_8a-mulu-9, level: '2'}
-  - {type: 其他, offset: 5903, content: 蓮居菴新法師往生傳, id: KR6q0226_J_8a-mulu-10, level: '2'}
-  - {type: 其他, offset: 6649, content: 新安程季清傳, id: KR6q0226_J_8a-mulu-11, level: '2'}
-  - {type: 其他, offset: 7314, content: 影渠道山二師合傳, id: KR6q0226_J_8a-mulu-12, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 傳, id: KR6q0226_J_8a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9, content: 瑞光了一源禪師傳, id: KR6q0226_J_8a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 464, content: 武林萬安雲禪師往生傳, id: KR6q0226_J_8a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 709, content: 吳興智福優婆夷往生傳, id: KR6q0226_J_8a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1119, content: 松陵鑒空寧禪師傳, id: KR6q0226_J_8a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1747, content: 璧如惺谷二友合傳, id: KR6q0226_J_8a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3833, content: 誦帚師往生傳, id: KR6q0226_J_8a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4629, content: 自觀印闍梨傳, id: KR6q0226_J_8a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5419, content: 妙圓尊者往生傳, id: KR6q0226_J_8a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5903, content: 蓮居菴新法師往生傳, id: KR6q0226_J_8a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6649, content: 新安程季清傳, id: KR6q0226_J_8a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7314, content: 影渠道山二師合傳, id: KR6q0226_J_8a-mulu-12, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7856, content: 靈峰蕅益大師宗論卷第八之一, id: KR6q0226_J_8a-juan-end, juan_n: 8a, jhead: 靈峰蕅益大師宗論卷第八之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -29,4 +29,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:1bd106462da13f5ea1ce2492a8789808287b668fb6226c3587fde20daaf48dc8
+hash: sha256:e1dea5ed708d954dc432e00f043c01d558f107bbb14b900db84094891b00a45b

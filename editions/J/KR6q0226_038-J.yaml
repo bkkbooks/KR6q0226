@@ -8,50 +8,50 @@ body:
   hash: sha256:d2732db4d4bd25090bc80ad954d583c006e62bf6259b3da452dfb34d09651d6c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第十之四, id: KR6q0226_J_10d-juan-start, juan_n: 10d, jhead: 靈峰蕅益大師宗論卷第十之四}
-  - {type: 其他, offset: 0, content: 詩偈四, id: KR6q0226_J_10d-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 示豁一二首, id: KR6q0226_J_10d-mulu-2, level: '2'}
-  - {type: 其他, offset: 152, content: 利濟寺禪堂放生念佛社偈, id: KR6q0226_J_10d-mulu-3, level: '2'}
-  - {type: 其他, offset: 268, content: 寄示禪關, id: KR6q0226_J_10d-mulu-4, level: '2'}
-  - {type: 其他, offset: 300, content: 庚寅自恣二偈, id: KR6q0226_J_10d-mulu-5, level: '2'}
-  - {type: 其他, offset: 442, content: 和荅譚埽菴, id: KR6q0226_J_10d-mulu-6, level: '2'}
-  - {type: 其他, offset: 475, content: 辛卯季秋重登西湖寺有感三首, id: KR6q0226_J_10d-mulu-7, level: '2'}
-  - {type: 其他, offset: 572, content: 阻雨福源用雪竇禪師白樂天韻, id: KR6q0226_J_10d-mulu-8, level: '2'}
-  - {type: 其他, offset: 697, content: 和荅王季延, id: KR6q0226_J_10d-mulu-9, level: '2'}
-  - {type: 其他, offset: 758, content: 送清源首座返江寧二偈, id: KR6q0226_J_10d-mulu-10, level: '2'}
-  - {type: 其他, offset: 880, content: 譚埽菴招同王止菴高念祖遊研山，予大病而返，漫賦二首, id: KR6q0226_J_10d-mulu-11, level: '2'}
-  - {type: 其他, offset: 987, content: 壬辰仲冬雨窗有感, id: KR6q0226_J_10d-mulu-12, level: '2'}
-  - {type: 其他, offset: 1095, content: 送用晦還新安兼寄堅密三首, id: KR6q0226_J_10d-mulu-13, level: '2'}
-  - {type: 其他, offset: 1275, content: 病起感時七偈, id: KR6q0226_J_10d-mulu-14, level: '2'}
-  - {type: 其他, offset: 1477, content: 癸巳元旦過秋曙拈花菴四偈, id: KR6q0226_J_10d-mulu-15, level: '2'}
-  - {type: 其他, offset: 1726, content: 吁嗟篇六章, id: KR6q0226_J_10d-mulu-16, level: '2'}
-  - {type: 其他, offset: 2250, content: 西窗自喻步寂音韻三首, id: KR6q0226_J_10d-mulu-17, level: '2'}
-  - {type: 其他, offset: 2428, content: 和寂音尊者達磨四種行偈, id: KR6q0226_J_10d-mulu-18, level: '2'}
-  - {type: 其他, offset: 2579, content: 將遊湯泉示三子三首, id: KR6q0226_J_10d-mulu-19, level: '2'}
-  - {type: 其他, offset: 2672, content: 容溪觀池魚, id: KR6q0226_J_10d-mulu-20, level: '2'}
-  - {type: 其他, offset: 2705, content: 帶雨觀白龍潭, id: KR6q0226_J_10d-mulu-21, level: '2'}
-  - {type: 其他, offset: 2767, content: 登文殊院疾作而返, id: KR6q0226_J_10d-mulu-22, level: '2'}
-  - {type: 其他, offset: 2803, content: 和荅吳粲如四首, id: KR6q0226_J_10d-mulu-23, level: '2'}
-  - {type: 其他, offset: 3034, content: 坐狎浪樓二首, id: KR6q0226_J_10d-mulu-24, level: '2'}
-  - {type: 其他, offset: 3096, content: 坐西竺菴偶成三偈, id: KR6q0226_J_10d-mulu-25, level: '2'}
-  - {type: 其他, offset: 3188, content: 示寶樹, id: KR6q0226_J_10d-mulu-26, level: '2'}
-  - {type: 其他, offset: 3303, content: 臨塘寺閱埋菴集, id: KR6q0226_J_10d-mulu-27, level: '2'}
-  - {type: 其他, offset: 3351, content: 荅無住生心義, id: KR6q0226_J_10d-mulu-28, level: '2'}
-  - {type: 其他, offset: 3437, content: 寄贈德水法主, id: KR6q0226_J_10d-mulu-29, level: '2'}
-  - {type: 其他, offset: 3471, content: 芙蓉苑, id: KR6q0226_J_10d-mulu-30, level: '2'}
-  - {type: 其他, offset: 3530, content: 題大蘇菴二首, id: KR6q0226_J_10d-mulu-31, level: '2'}
-  - {type: 其他, offset: 3648, content: 入山二偈, id: KR6q0226_J_10d-mulu-32, level: '2'}
-  - {type: 其他, offset: 3764, content: 雨窗偶詠二偈, id: KR6q0226_J_10d-mulu-33, level: '2'}
-  - {type: 其他, offset: 3882, content: 五月二十七日大病初起偶述三偈, id: KR6q0226_J_10d-mulu-34, level: '2'}
-  - {type: 其他, offset: 4064, content: 病起警策偈六章, id: KR6q0226_J_10d-mulu-35, level: '2'}
-  - {type: 其他, offset: 4263, content: 閱藏畢偶成二偈, id: KR6q0226_J_10d-mulu-36, level: '2'}
-  - {type: 其他, offset: 4382, content: 雨窗自喻四偈, id: KR6q0226_J_10d-mulu-37, level: '2'}
-  - {type: 其他, offset: 4617, content: 獨坐書懷二首, id: KR6q0226_J_10d-mulu-38, level: '2'}
-  - {type: 其他, offset: 4703, content: 病中口號, id: KR6q0226_J_10d-mulu-39, level: '2'}
-  - {type: 其他, offset: 4753, content: 病閒偶成, id: KR6q0226_J_10d-mulu-40, level: '2'}
-  - {type: 其他, offset: 4819, content: 大病初起求生淨土六首, id: KR6q0226_J_10d-mulu-41, level: '2'}
-  - {type: 其他, offset: 5165, content: 贈王雪友, id: KR6q0226_J_10d-mulu-42, level: '2'}
-  - {type: 其他, offset: 5225, content: 甲午除夕, id: KR6q0226_J_10d-mulu-43, level: '2'}
-  - {type: 其他, offset: 5285, content: 乙未元旦二首, id: KR6q0226_J_10d-mulu-44, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 詩偈四, id: KR6q0226_J_10d-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 示豁一二首, id: KR6q0226_J_10d-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 152, content: 利濟寺禪堂放生念佛社偈, id: KR6q0226_J_10d-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 268, content: 寄示禪關, id: KR6q0226_J_10d-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 300, content: 庚寅自恣二偈, id: KR6q0226_J_10d-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 442, content: 和荅譚埽菴, id: KR6q0226_J_10d-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 475, content: 辛卯季秋重登西湖寺有感三首, id: KR6q0226_J_10d-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 572, content: 阻雨福源用雪竇禪師白樂天韻, id: KR6q0226_J_10d-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 697, content: 和荅王季延, id: KR6q0226_J_10d-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 758, content: 送清源首座返江寧二偈, id: KR6q0226_J_10d-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 880, content: 譚埽菴招同王止菴高念祖遊研山，予大病而返，漫賦二首, id: KR6q0226_J_10d-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 987, content: 壬辰仲冬雨窗有感, id: KR6q0226_J_10d-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1095, content: 送用晦還新安兼寄堅密三首, id: KR6q0226_J_10d-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1275, content: 病起感時七偈, id: KR6q0226_J_10d-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1477, content: 癸巳元旦過秋曙拈花菴四偈, id: KR6q0226_J_10d-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1726, content: 吁嗟篇六章, id: KR6q0226_J_10d-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2250, content: 西窗自喻步寂音韻三首, id: KR6q0226_J_10d-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2428, content: 和寂音尊者達磨四種行偈, id: KR6q0226_J_10d-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2579, content: 將遊湯泉示三子三首, id: KR6q0226_J_10d-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2672, content: 容溪觀池魚, id: KR6q0226_J_10d-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2705, content: 帶雨觀白龍潭, id: KR6q0226_J_10d-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2767, content: 登文殊院疾作而返, id: KR6q0226_J_10d-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2803, content: 和荅吳粲如四首, id: KR6q0226_J_10d-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3034, content: 坐狎浪樓二首, id: KR6q0226_J_10d-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3096, content: 坐西竺菴偶成三偈, id: KR6q0226_J_10d-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3188, content: 示寶樹, id: KR6q0226_J_10d-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3303, content: 臨塘寺閱埋菴集, id: KR6q0226_J_10d-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3351, content: 荅無住生心義, id: KR6q0226_J_10d-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3437, content: 寄贈德水法主, id: KR6q0226_J_10d-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3471, content: 芙蓉苑, id: KR6q0226_J_10d-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3530, content: 題大蘇菴二首, id: KR6q0226_J_10d-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3648, content: 入山二偈, id: KR6q0226_J_10d-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3764, content: 雨窗偶詠二偈, id: KR6q0226_J_10d-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3882, content: 五月二十七日大病初起偶述三偈, id: KR6q0226_J_10d-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4064, content: 病起警策偈六章, id: KR6q0226_J_10d-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4263, content: 閱藏畢偶成二偈, id: KR6q0226_J_10d-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4382, content: 雨窗自喻四偈, id: KR6q0226_J_10d-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4617, content: 獨坐書懷二首, id: KR6q0226_J_10d-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4703, content: 病中口號, id: KR6q0226_J_10d-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4753, content: 病閒偶成, id: KR6q0226_J_10d-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4819, content: 大病初起求生淨土六首, id: KR6q0226_J_10d-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5165, content: 贈王雪友, id: KR6q0226_J_10d-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5225, content: 甲午除夕, id: KR6q0226_J_10d-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5285, content: 乙未元旦二首, id: KR6q0226_J_10d-mulu-44, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5539, content: 靈峰蕅益大師宗論卷第十之四終, id: KR6q0226_J_014-juan-end, juan_n: '014', jhead: 靈峰蕅益大師宗論卷第十之四終}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -61,4 +61,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:a66d8150978db7c746aef86673f328298a512d182481f632ed48a4fb6d37e101
+hash: sha256:2fea000834383a2182fb68f053995474dcf1b9768265875cb2bce74883f63d55

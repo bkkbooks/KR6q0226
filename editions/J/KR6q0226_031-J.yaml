@@ -8,10 +8,10 @@ body:
   hash: sha256:bd3e07a8eac90988ebc2f5d6ce67697ed622cf80cf786de0daafd30ea0fe576c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第九之一, id: KR6q0226_J_9a-juan-start, juan_n: 9a, jhead: 靈峰蕅益大師宗論卷第九之一}
-  - {type: 其他, offset: 8, content: 頌一, id: KR6q0226_J_9a-mulu-1, level: '1'}
-  - {type: 其他, offset: 10, content: 大方廣佛華嚴經頌一百首, id: KR6q0226_J_9a-mulu-2, level: '2'}
-  - {type: 其他, offset: 4858, content: 大佛頂首楞嚴經二十五圓通頌三十一首, id: KR6q0226_J_9a-mulu-3, level: '2'}
-  - {type: 其他, offset: 6359, content: 妙法蓮華經品頌三十三首, id: KR6q0226_J_9a-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 頌一, id: KR6q0226_J_9a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10, content: 大方廣佛華嚴經頌一百首, id: KR6q0226_J_9a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4858, content: 大佛頂首楞嚴經二十五圓通頌三十一首, id: KR6q0226_J_9a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6359, content: 妙法蓮華經品頌三十三首, id: KR6q0226_J_9a-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7986, content: 靈峰蕅益大師宗論卷第九之一, id: KR6q0226_J_9a-juan-end, juan_n: 9a, jhead: 靈峰蕅益大師宗論卷第九之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:e8f0369b5e5d821ab98f95840867e3d7b7f8cc306e023752ef71284d328dd5de
+hash: sha256:ca38c8ca10943d0f0b9d5e934bc3924fe85c6823c9770e32fcb400b0087ab024

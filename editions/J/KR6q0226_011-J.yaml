@@ -8,20 +8,20 @@ body:
   hash: sha256:01a11a3ae6737dee60454d2d9fae9cd03969a23de5c8def9180d150e1000e75f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第三之一, id: KR6q0226_J_3a-juan-start, juan_n: 3a, jhead: 靈峰蕅益大師宗論卷第三之一}
-  - {type: 其他, offset: 8, content: 荅問一, id: KR6q0226_J_3a-mulu-1, level: '1'}
-  - {type: 其他, offset: 11, content: 荅卓左車彌陀疏鈔三十二問, id: KR6q0226_J_3a-mulu-2, level: '2'}
-  - {type: 其他, offset: 5033, content: 荅印生四問, id: KR6q0226_J_3a-mulu-3, level: '2'}
-  - {type: 其他, offset: 5624, content: 代荅劉心城又上博山四問, id: KR6q0226_J_3a-mulu-4, level: '2'}
-  - {type: 其他, offset: 6277, content: 擬荅忘所上博山書問, id: KR6q0226_J_3a-mulu-5, level: '2'}
-  - {type: 其他, offset: 6972, content: 擬荅白居易問寂音禪師書, id: KR6q0226_J_3a-mulu-6, level: '2'}
-  - {type: 其他, offset: 7329, content: 荅人問參究初心方便說, id: KR6q0226_J_3a-mulu-7, level: '2'}
-  - {type: 其他, offset: 7492, content: 荅菩薩戒九問, id: KR6q0226_J_3a-mulu-8, level: '2'}
-  - {type: 其他, offset: 8891, content: 荅黃稚谷三問, id: KR6q0226_J_3a-mulu-9, level: '2'}
-  - {type: 其他, offset: 9668, content: 荅陳弘袞二問, id: KR6q0226_J_3a-mulu-10, level: '2'}
-  - {type: 其他, offset: 10203, content: 荅元賡問, id: KR6q0226_J_3a-mulu-11, level: '2'}
-  - {type: 其他, offset: 10348, content: 荅鄧靖起三問, id: KR6q0226_J_3a-mulu-12, level: '2'}
-  - {type: 其他, offset: 10918, content: 荅淨性三問, id: KR6q0226_J_3a-mulu-13, level: '2'}
-  - {type: 其他, offset: 11365, content: 荅淨塵問, id: KR6q0226_J_3a-mulu-14, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 荅問一, id: KR6q0226_J_3a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11, content: 荅卓左車彌陀疏鈔三十二問, id: KR6q0226_J_3a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5033, content: 荅印生四問, id: KR6q0226_J_3a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5624, content: 代荅劉心城又上博山四問, id: KR6q0226_J_3a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6277, content: 擬荅忘所上博山書問, id: KR6q0226_J_3a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6972, content: 擬荅白居易問寂音禪師書, id: KR6q0226_J_3a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7329, content: 荅人問參究初心方便說, id: KR6q0226_J_3a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7492, content: 荅菩薩戒九問, id: KR6q0226_J_3a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8891, content: 荅黃稚谷三問, id: KR6q0226_J_3a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9668, content: 荅陳弘袞二問, id: KR6q0226_J_3a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10203, content: 荅元賡問, id: KR6q0226_J_3a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10348, content: 荅鄧靖起三問, id: KR6q0226_J_3a-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10918, content: 荅淨性三問, id: KR6q0226_J_3a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11365, content: 荅淨塵問, id: KR6q0226_J_3a-mulu-14, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11872, content: 靈峰蕅益大師宗論卷第卷三之一, id: KR6q0226_J_3a-juan-end, juan_n: 3a, jhead: 靈峰蕅益大師宗論卷第卷三之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -31,4 +31,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:c2c579e36dfc33a4714d7f6172fb9e5b1669ce492db81a0952902aeca48d28fd
+hash: sha256:6b29d9e24095dadedf0873fc84d6b138a21b5c614b131c5ca554de91e958c7a9

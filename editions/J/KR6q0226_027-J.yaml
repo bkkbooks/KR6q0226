@@ -8,21 +8,21 @@ body:
   hash: sha256:503dfe1bb4e9beb3172c3db341547e6129439de1ff953d14a56fb369968cf5cf
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第七之四, id: KR6q0226_J_7d-juan-start, juan_n: 7d, jhead: 靈峰蕅益大師宗論卷第七之四}
-  - {type: 其他, offset: 0, content: 疏二, id: KR6q0226_J_7d-mulu-1, level: '1'}
-  - {type: 其他, offset: 2, content: 募造敬字菴疏, id: KR6q0226_J_7d-mulu-2, level: '2'}
-  - {type: 其他, offset: 181, content: 淨然沙彌化念佛疏, id: KR6q0226_J_7d-mulu-3, level: '2'}
-  - {type: 其他, offset: 688, content: 忍草沙彌化念佛疏, id: KR6q0226_J_7d-mulu-4, level: '2'}
-  - {type: 其他, offset: 962, content: 建盂蘭盆會疏, id: KR6q0226_J_7d-mulu-5, level: '2'}
-  - {type: 其他, offset: 1562, content: 敷先開士守龕助緣疏, id: KR6q0226_J_7d-mulu-6, level: '2'}
-  - {type: 其他, offset: 1862, content: 善生開士飯僧功德疏, id: KR6q0226_J_7d-mulu-7, level: '2'}
-  - {type: 其他, offset: 1961, content: 重修觀音菴疏, id: KR6q0226_J_7d-mulu-8, level: '2'}
-  - {type: 其他, offset: 2106, content: 大悲圓行疏, id: KR6q0226_J_7d-mulu-9, level: '2'}
-  - {type: 其他, offset: 2325, content: 結社修淨業兼閱華嚴大鈔助緣疏, id: KR6q0226_J_7d-mulu-10, level: '2'}
-  - {type: 其他, offset: 2589, content: 募刻憨山大師全集疏, id: KR6q0226_J_7d-mulu-11, level: '2'}
-  - {type: 其他, offset: 2943, content: 廬山五乳峰法雲寺重造大殿疏, id: KR6q0226_J_7d-mulu-12, level: '2'}
-  - {type: 其他, offset: 3273, content: 念荳兒佛疏, id: KR6q0226_J_7d-mulu-13, level: '2'}
-  - {type: 其他, offset: 3547, content: 金陵三教祠重勸施棺疏, id: KR6q0226_J_7d-mulu-14, level: '2'}
-  - {type: 其他, offset: 4125, content: 水陸大齋疏, id: KR6q0226_J_7d-mulu-15, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 疏二, id: KR6q0226_J_7d-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2, content: 募造敬字菴疏, id: KR6q0226_J_7d-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 181, content: 淨然沙彌化念佛疏, id: KR6q0226_J_7d-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 688, content: 忍草沙彌化念佛疏, id: KR6q0226_J_7d-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 962, content: 建盂蘭盆會疏, id: KR6q0226_J_7d-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1562, content: 敷先開士守龕助緣疏, id: KR6q0226_J_7d-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1862, content: 善生開士飯僧功德疏, id: KR6q0226_J_7d-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1961, content: 重修觀音菴疏, id: KR6q0226_J_7d-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2106, content: 大悲圓行疏, id: KR6q0226_J_7d-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2325, content: 結社修淨業兼閱華嚴大鈔助緣疏, id: KR6q0226_J_7d-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2589, content: 募刻憨山大師全集疏, id: KR6q0226_J_7d-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2943, content: 廬山五乳峰法雲寺重造大殿疏, id: KR6q0226_J_7d-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3273, content: 念荳兒佛疏, id: KR6q0226_J_7d-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3547, content: 金陵三教祠重勸施棺疏, id: KR6q0226_J_7d-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4125, content: 水陸大齋疏, id: KR6q0226_J_7d-mulu-15, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4867, content: 靈峰蕅益大師宗論卷第七之四終, id: KR6q0226_J_7d-juan-end, juan_n: 7d, jhead: 靈峰蕅益大師宗論卷第七之四終}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -32,4 +32,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:0ea5fb981b5176a2710beb0169f19e12646bb7fa6d69d3a8fdab795470f3863f
+hash: sha256:cab921a218863f005e0de46496e1d5694afaf34534a8853805036b3c6e860ffc

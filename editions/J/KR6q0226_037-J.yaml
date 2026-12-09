@@ -8,53 +8,53 @@ body:
   hash: sha256:5e95b4f368440cd12edec711394a010ded4c3fd0b73b1e9afa35daf1bc43706f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第十之三, id: KR6q0226_J_10c-juan-start, juan_n: 10c, jhead: 靈峰蕅益大師宗論卷第十之三}
-  - {type: 其他, offset: 0, content: 詩偈三, id: KR6q0226_J_10c-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 檇李天寧禪堂度歲即事, id: KR6q0226_J_10c-mulu-2, level: '2'}
-  - {type: 其他, offset: 69, content: 寄吳西城先生, id: KR6q0226_J_10c-mulu-3, level: '2'}
-  - {type: 其他, offset: 131, content: 士民失德亢旱不雨野人憂之賦四月, id: KR6q0226_J_10c-mulu-4, level: '2'}
-  - {type: 其他, offset: 402, content: 和荅吳叔雅, id: KR6q0226_J_10c-mulu-5, level: '2'}
-  - {type: 其他, offset: 463, content: 中秋後二日群鶴集於靈峰賦靈鳥, id: KR6q0226_J_10c-mulu-6, level: '2'}
-  - {type: 其他, offset: 531, content: 用韻題背坐圖二首, id: KR6q0226_J_10c-mulu-7, level: '2'}
-  - {type: 其他, offset: 595, content: 和陳非白三首, id: KR6q0226_J_10c-mulu-8, level: '2'}
-  - {type: 其他, offset: 769, content: 和張興公二首, id: KR6q0226_J_10c-mulu-9, level: '2'}
-  - {type: 其他, offset: 887, content: 和荅宋量公, id: KR6q0226_J_10c-mulu-10, level: '2'}
-  - {type: 其他, offset: 948, content: 贈耦西, id: KR6q0226_J_10c-mulu-11, level: '2'}
-  - {type: 其他, offset: 1041, content: 示偈六首, id: KR6q0226_J_10c-mulu-12, level: '2'}
-  - {type: 其他, offset: 1231, content: 題謝在之扇頭, id: KR6q0226_J_10c-mulu-13, level: '2'}
-  - {type: 其他, offset: 1268, content: 贈魏國徐燕超居士, id: KR6q0226_J_10c-mulu-14, level: '2'}
-  - {type: 其他, offset: 1332, content: 壽劉今度六旬, id: KR6q0226_J_10c-mulu-15, level: '2'}
-  - {type: 其他, offset: 1358, content: 五戒歌示憨月, id: KR6q0226_J_10c-mulu-16, level: '2'}
-  - {type: 其他, offset: 1567, content: 示昱巖, id: KR6q0226_J_10c-mulu-17, level: '2'}
-  - {type: 其他, offset: 1610, content: 示馬光世, id: KR6q0226_J_10c-mulu-18, level: '2'}
-  - {type: 其他, offset: 1724, content: 施茶偈, id: KR6q0226_J_10c-mulu-19, level: '2'}
-  - {type: 其他, offset: 1769, content: 楊輔之讀破空論, id: KR6q0226_J_10c-mulu-20, level: '2'}
-  - {type: 其他, offset: 1832, content: 題旻昭畫贈季筏, id: KR6q0226_J_10c-mulu-21, level: '2'}
-  - {type: 其他, offset: 1867, content: 示君甫, id: KR6q0226_J_10c-mulu-22, level: '2'}
-  - {type: 其他, offset: 1890, content: 和荅宋量公, id: KR6q0226_J_10c-mulu-23, level: '2'}
-  - {type: 其他, offset: 1951, content: 學道偈, id: KR6q0226_J_10c-mulu-24, level: '2'}
-  - {type: 其他, offset: 2134, content: 迥者隱納之深痛也, id: KR6q0226_J_10c-mulu-25, level: '2'}
-  - {type: 其他, offset: 2382, content: 入山四首, id: KR6q0226_J_10c-mulu-26, level: '2'}
-  - {type: 其他, offset: 2526, content: 寄壽幽棲主人, id: KR6q0226_J_10c-mulu-27, level: '2'}
-  - {type: 其他, offset: 2560, content: 知足偈, id: KR6q0226_J_10c-mulu-28, level: '2'}
-  - {type: 其他, offset: 2603, content: 七淨督梓大佛頂經玄文, id: KR6q0226_J_10c-mulu-29, level: '2'}
-  - {type: 其他, offset: 2823, content: 祖堂度歲寫懷二首, id: KR6q0226_J_10c-mulu-30, level: '2'}
-  - {type: 其他, offset: 2943, content: 偶成三絕, id: KR6q0226_J_10c-mulu-31, level: '2'}
-  - {type: 其他, offset: 3031, content: 續夢中句, id: KR6q0226_J_10c-mulu-32, level: '2'}
-  - {type: 其他, offset: 3136, content: 丙戌春幻遊石城，隨緣閱藏以償夙願夜夢塑地藏大士，身首具，手足未成感賦, id: KR6q0226_J_10c-mulu-33, level: '2'}
-  - {type: 其他, offset: 3223, content: 雨窗偶成, id: KR6q0226_J_10c-mulu-34, level: '2'}
-  - {type: 其他, offset: 3307, content: 病中有感, id: KR6q0226_J_10c-mulu-35, level: '2'}
-  - {type: 其他, offset: 3409, content: 閱大智度論畢紀懷四首, id: KR6q0226_J_10c-mulu-36, level: '2'}
-  - {type: 其他, offset: 3649, content: 示庸菴比丘, id: KR6q0226_J_10c-mulu-37, level: '2'}
-  - {type: 其他, offset: 3744, content: 丙戌生辰驟雨初霽偶成, id: KR6q0226_J_10c-mulu-38, level: '2'}
-  - {type: 其他, offset: 3834, content: 壽馬太昭四十, id: KR6q0226_J_10c-mulu-39, level: '2'}
-  - {type: 其他, offset: 3938, content: 和荅張興公二首, id: KR6q0226_J_10c-mulu-40, level: '2'}
-  - {type: 其他, offset: 4057, content: 丙戌中秋懷淨土, id: KR6q0226_J_10c-mulu-41, level: '2'}
-  - {type: 其他, offset: 4120, content: 丙戌重陽同湛公登祖堂山頂, id: KR6q0226_J_10c-mulu-42, level: '2'}
-  - {type: 其他, offset: 4188, content: 悼予正法友, id: KR6q0226_J_10c-mulu-43, level: '2'}
-  - {type: 其他, offset: 4263, content: 輓旅泊大德, id: KR6q0226_J_10c-mulu-44, level: '2'}
-  - {type: 其他, offset: 4324, content: 示陳砥中, id: KR6q0226_J_10c-mulu-45, level: '2'}
-  - {type: 其他, offset: 4457, content: 靈奕生日以偈示之, id: KR6q0226_J_10c-mulu-46, level: '2'}
-  - {type: 其他, offset: 4505, content: 示別兩堂法友, id: KR6q0226_J_10c-mulu-47, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 詩偈三, id: KR6q0226_J_10c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 檇李天寧禪堂度歲即事, id: KR6q0226_J_10c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 69, content: 寄吳西城先生, id: KR6q0226_J_10c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 131, content: 士民失德亢旱不雨野人憂之賦四月, id: KR6q0226_J_10c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 402, content: 和荅吳叔雅, id: KR6q0226_J_10c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 463, content: 中秋後二日群鶴集於靈峰賦靈鳥, id: KR6q0226_J_10c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 531, content: 用韻題背坐圖二首, id: KR6q0226_J_10c-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 595, content: 和陳非白三首, id: KR6q0226_J_10c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 769, content: 和張興公二首, id: KR6q0226_J_10c-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 887, content: 和荅宋量公, id: KR6q0226_J_10c-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 948, content: 贈耦西, id: KR6q0226_J_10c-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1041, content: 示偈六首, id: KR6q0226_J_10c-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1231, content: 題謝在之扇頭, id: KR6q0226_J_10c-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1268, content: 贈魏國徐燕超居士, id: KR6q0226_J_10c-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1332, content: 壽劉今度六旬, id: KR6q0226_J_10c-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1358, content: 五戒歌示憨月, id: KR6q0226_J_10c-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1567, content: 示昱巖, id: KR6q0226_J_10c-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1610, content: 示馬光世, id: KR6q0226_J_10c-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1724, content: 施茶偈, id: KR6q0226_J_10c-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1769, content: 楊輔之讀破空論, id: KR6q0226_J_10c-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1832, content: 題旻昭畫贈季筏, id: KR6q0226_J_10c-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1867, content: 示君甫, id: KR6q0226_J_10c-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1890, content: 和荅宋量公, id: KR6q0226_J_10c-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1951, content: 學道偈, id: KR6q0226_J_10c-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2134, content: 迥者隱納之深痛也, id: KR6q0226_J_10c-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2382, content: 入山四首, id: KR6q0226_J_10c-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2526, content: 寄壽幽棲主人, id: KR6q0226_J_10c-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2560, content: 知足偈, id: KR6q0226_J_10c-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2603, content: 七淨督梓大佛頂經玄文, id: KR6q0226_J_10c-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2823, content: 祖堂度歲寫懷二首, id: KR6q0226_J_10c-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2943, content: 偶成三絕, id: KR6q0226_J_10c-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3031, content: 續夢中句, id: KR6q0226_J_10c-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3136, content: 丙戌春幻遊石城，隨緣閱藏以償夙願夜夢塑地藏大士，身首具，手足未成感賦, id: KR6q0226_J_10c-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3223, content: 雨窗偶成, id: KR6q0226_J_10c-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3307, content: 病中有感, id: KR6q0226_J_10c-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3409, content: 閱大智度論畢紀懷四首, id: KR6q0226_J_10c-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3649, content: 示庸菴比丘, id: KR6q0226_J_10c-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3744, content: 丙戌生辰驟雨初霽偶成, id: KR6q0226_J_10c-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3834, content: 壽馬太昭四十, id: KR6q0226_J_10c-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3938, content: 和荅張興公二首, id: KR6q0226_J_10c-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4057, content: 丙戌中秋懷淨土, id: KR6q0226_J_10c-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4120, content: 丙戌重陽同湛公登祖堂山頂, id: KR6q0226_J_10c-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4188, content: 悼予正法友, id: KR6q0226_J_10c-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4263, content: 輓旅泊大德, id: KR6q0226_J_10c-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4324, content: 示陳砥中, id: KR6q0226_J_10c-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4457, content: 靈奕生日以偈示之, id: KR6q0226_J_10c-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4505, content: 示別兩堂法友, id: KR6q0226_J_10c-mulu-47, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4551, content: 靈峰蕅益大師宗論卷第十之三, id: KR6q0226_J_10c-juan-end, juan_n: 10c, jhead: 靈峰蕅益大師宗論卷第十之三}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -64,4 +64,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:d6b3b11e10b452032044742cec880df7d2fd0c1a17e956c118a43c03d190718a
+hash: sha256:6419a91422b60009b95745474743d484a6842476b10a46ee5ce199107504bb3b

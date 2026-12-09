@@ -8,14 +8,14 @@ body:
   hash: sha256:5b4fb8b22fd7d17328da79c408fff208df7a51d792159c3917f350fd0a413bf1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第三之二, id: KR6q0226_J_3b-juan-start, juan_n: 3b, jhead: 靈峰蕅益大師宗論卷第三之二}
-  - {type: 其他, offset: 0, content: 荅問二, id: KR6q0226_J_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 荅張叔韓問, id: KR6q0226_J_3b-mulu-2, level: '2'}
-  - {type: 其他, offset: 101, content: 荅敷先問, id: KR6q0226_J_3b-mulu-3, level: '2'}
-  - {type: 其他, offset: 592, content: 荅庸菴二問, id: KR6q0226_J_3b-mulu-4, level: '2'}
-  - {type: 其他, offset: 764, content: 荅湛持公三問, id: KR6q0226_J_3b-mulu-5, level: '2'}
-  - {type: 其他, offset: 1299, content: 壇中十問十荅, id: KR6q0226_J_3b-mulu-6, level: '2'}
-  - {type: 其他, offset: 5018, content: 續一問荅, id: KR6q0226_J_3b-mulu-7, level: '2'}
-  - {type: 其他, offset: 6112, content: 性學開蒙荅問, id: KR6q0226_J_3b-mulu-8, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 荅問二, id: KR6q0226_J_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 荅張叔韓問, id: KR6q0226_J_3b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 101, content: 荅敷先問, id: KR6q0226_J_3b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 592, content: 荅庸菴二問, id: KR6q0226_J_3b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 764, content: 荅湛持公三問, id: KR6q0226_J_3b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1299, content: 壇中十問十荅, id: KR6q0226_J_3b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5018, content: 續一問荅, id: KR6q0226_J_3b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6112, content: 性學開蒙荅問, id: KR6q0226_J_3b-mulu-8, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11126, content: 靈峰蕅益大師宗論卷第三之二, id: KR6q0226_J_3b-juan-end, juan_n: 3b, jhead: 靈峰蕅益大師宗論卷第三之二}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:172dddbd65e0dca7a7d62818aa9b5e2764e90fef90c32506331adcc208bf65f5
+hash: sha256:74f2ae3978fc5eb8ef588132dd35bc3c4dfd51f544b8ff344ce3e70ac9be1e00

@@ -8,17 +8,17 @@ body:
   hash: sha256:be1f38676403eb1d31368e74428db99e9c3ef73571df0f0c495d96f8fb6dad0f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第八之三, id: KR6q0226_J_8c-juan-start, juan_n: 8c, jhead: 靈峰蕅益大師宗論卷第八之三}
-  - {type: 其他, offset: 0, content: 塔誌銘, id: KR6q0226_J_8c-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 樵雲律師塔誌銘, id: KR6q0226_J_8c-mulu-2, level: '2'}
-  - {type: 其他, offset: 563, content: 紫竹林顓愚大師爪髮衣缽塔誌銘, id: KR6q0226_J_8c-mulu-3, level: '2'}
-  - {type: 其他, offset: 2049, content: 祭文, id: KR6q0226_J_8c-mulu-4, level: '1'}
-  - {type: 其他, offset: 2051, content: 然香供無盡師伯文, id: KR6q0226_J_8c-mulu-5, level: '2'}
-  - {type: 其他, offset: 2325, content: 弔不忘文, id: KR6q0226_J_8c-mulu-6, level: '2'}
-  - {type: 其他, offset: 2723, content: 奠影渠靈隱二兄文, id: KR6q0226_J_8c-mulu-7, level: '2'}
-  - {type: 其他, offset: 3230, content: 祭顓愚大師爪髮衣缽塔文, id: KR6q0226_J_8c-mulu-8, level: '2'}
-  - {type: 其他, offset: 3664, content: 祭在庸維那文, id: KR6q0226_J_8c-mulu-9, level: '2'}
-  - {type: 其他, offset: 4000, content: 祭了因賢弟文, id: KR6q0226_J_8c-mulu-10, level: '2'}
-  - {type: 其他, offset: 4539, content: 寄奠新伊大法師文, id: KR6q0226_J_8c-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 塔誌銘, id: KR6q0226_J_8c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 樵雲律師塔誌銘, id: KR6q0226_J_8c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 563, content: 紫竹林顓愚大師爪髮衣缽塔誌銘, id: KR6q0226_J_8c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2049, content: 祭文, id: KR6q0226_J_8c-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2051, content: 然香供無盡師伯文, id: KR6q0226_J_8c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2325, content: 弔不忘文, id: KR6q0226_J_8c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2723, content: 奠影渠靈隱二兄文, id: KR6q0226_J_8c-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3230, content: 祭顓愚大師爪髮衣缽塔文, id: KR6q0226_J_8c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3664, content: 祭在庸維那文, id: KR6q0226_J_8c-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4000, content: 祭了因賢弟文, id: KR6q0226_J_8c-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4539, content: 寄奠新伊大法師文, id: KR6q0226_J_8c-mulu-11, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4869, content: 靈峰蕅益大師宗論卷第八之三, id: KR6q0226_J_8c-juan-end, juan_n: 8c, jhead: 靈峰蕅益大師宗論卷第八之三}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -28,4 +28,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:c202f708a4f6c38889b0450dd2f823bd51eb8bf39ea94d4021bf741667e4f9ed
+hash: sha256:703c760059a6c71e5589512011d3efdd15ca584eebbb4128a7c5407804d4ff72

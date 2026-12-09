@@ -8,16 +8,16 @@ body:
   hash: sha256:1da28cbb52a523371ec8c1b8a52f88aadb23375415795b67b214553752d2ac4e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第一之三, id: KR6q0226_J_1c-juan-start, juan_n: 1c, jhead: 靈峰蕅益大師宗論卷第一之三}
-  - {type: 其他, offset: 0, content: 願文三, id: KR6q0226_J_1c-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 九華地藏塔前願文, id: KR6q0226_J_1c-mulu-2, level: '2'}
-  - {type: 其他, offset: 442, content: 十周願文, id: KR6q0226_J_1c-mulu-3, level: '2'}
-  - {type: 其他, offset: 970, content: 持咒文, id: KR6q0226_J_1c-mulu-4, level: '2'}
-  - {type: 其他, offset: 1339, content: 閱藏願文, id: KR6q0226_J_1c-mulu-5, level: '2'}
-  - {type: 其他, offset: 1660, content: 完梵網告文, id: KR6q0226_J_1c-mulu-6, level: '2'}
-  - {type: 其他, offset: 2768, content: 滅定業咒壇懺願文, id: KR6q0226_J_1c-mulu-7, level: '2'}
-  - {type: 其他, offset: 4507, content: 陳罪求哀疏, id: KR6q0226_J_1c-mulu-8, level: '2'}
-  - {type: 其他, offset: 5568, content: 為如是師六七禮懺疏, id: KR6q0226_J_1c-mulu-9, level: '2'}
-  - {type: 其他, offset: 6076, content: 盂蘭盆大齋報恩普度道場總別合疏, id: KR6q0226_J_1c-mulu-10, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 願文三, id: KR6q0226_J_1c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 九華地藏塔前願文, id: KR6q0226_J_1c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 442, content: 十周願文, id: KR6q0226_J_1c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 970, content: 持咒文, id: KR6q0226_J_1c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1339, content: 閱藏願文, id: KR6q0226_J_1c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1660, content: 完梵網告文, id: KR6q0226_J_1c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2768, content: 滅定業咒壇懺願文, id: KR6q0226_J_1c-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4507, content: 陳罪求哀疏, id: KR6q0226_J_1c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5568, content: 為如是師六七禮懺疏, id: KR6q0226_J_1c-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6076, content: 盂蘭盆大齋報恩普度道場總別合疏, id: KR6q0226_J_1c-mulu-10, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6616, content: 靈峰蕅益大師宗論卷第一之三, id: KR6q0226_J_1c-juan-end, juan_n: 1c, jhead: 靈峰蕅益大師宗論卷第一之三}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -27,4 +27,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:9518f9cbd4e0f321f9a1da789aa4e715370dd8d370803a38e815aff724a93c93
+hash: sha256:ab59abe02e0ecbecc656d655801cd7437ce08a1d969c9223ee9beb9e2acf3362

@@ -8,39 +8,39 @@ body:
   hash: sha256:508d29140a38d8ed04b7bf222b07a0c0e1b5b69f329d152d3dbbe9dcf3352a56
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第九之三, id: KR6q0226_J_9c-juan-start, juan_n: 9c, jhead: 靈峰蕅益大師宗論卷第九之三}
-  - {type: 其他, offset: 0, content: 贊一, id: KR6q0226_J_9c-mulu-1, level: '1'}
-  - {type: 其他, offset: 2, content: 釋迦牟尼佛像贊二首, id: KR6q0226_J_9c-mulu-2, level: '2'}
-  - {type: 其他, offset: 75, content: 阿彌陀佛像贊九首, id: KR6q0226_J_9c-mulu-3, level: '2'}
-  - {type: 其他, offset: 644, content: 一佛二菩薩像贊二首, id: KR6q0226_J_9c-mulu-4, level: '2'}
-  - {type: 其他, offset: 889, content: 三大士像贊, id: KR6q0226_J_9c-mulu-5, level: '2'}
-  - {type: 其他, offset: 949, content: 地藏慈尊像贊五首, id: KR6q0226_J_9c-mulu-6, level: '2'}
-  - {type: 其他, offset: 1215, content: 普賢願王像贊二首, id: KR6q0226_J_9c-mulu-7, level: '2'}
-  - {type: 其他, offset: 1303, content: 文殊師利法王子贊二首, id: KR6q0226_J_9c-mulu-8, level: '2'}
-  - {type: 其他, offset: 1423, content: 普門大士像贊二十四首, id: KR6q0226_J_9c-mulu-9, level: '2'}
-  - {type: 其他, offset: 2579, content: 阿羅漢像贊二首, id: KR6q0226_J_9c-mulu-10, level: '2'}
-  - {type: 其他, offset: 2665, content: 布袋和尚像贊三首, id: KR6q0226_J_9c-mulu-11, level: '2'}
-  - {type: 其他, offset: 2796, content: 寒山拾得子像贊三首, id: KR6q0226_J_9c-mulu-12, level: '2'}
-  - {type: 其他, offset: 2941, content: 達磨大師像贊五首, id: KR6q0226_J_9c-mulu-13, level: '2'}
-  - {type: 其他, offset: 3220, content: 幽溪開山始祖融禪師像贊, id: KR6q0226_J_9c-mulu-14, level: '2'}
-  - {type: 其他, offset: 3296, content: 四明尊者法智大師像贊, id: KR6q0226_J_9c-mulu-15, level: '2'}
-  - {type: 其他, offset: 3406, content: 紫柏尊者達大師像贊二首, id: KR6q0226_J_9c-mulu-16, level: '2'}
-  - {type: 其他, offset: 3535, content: 憨山師翁清大師像贊三首, id: KR6q0226_J_9c-mulu-17, level: '2'}
-  - {type: 其他, offset: 3736, content: 雪浪大師贊, id: KR6q0226_J_9c-mulu-18, level: '2'}
-  - {type: 其他, offset: 3771, content: 雲棲和尚蓮大師像贊三首, id: KR6q0226_J_9c-mulu-19, level: '2'}
-  - {type: 其他, offset: 3983, content: 博山無異師伯像贊二首, id: KR6q0226_J_9c-mulu-20, level: '2'}
-  - {type: 其他, offset: 4116, content: 靈隱兄像贊, id: KR6q0226_J_9c-mulu-21, level: '2'}
-  - {type: 其他, offset: 4173, content: 誦帚律師像贊, id: KR6q0226_J_9c-mulu-22, level: '2'}
-  - {type: 其他, offset: 4225, content: 雪航法主像贊二首, id: KR6q0226_J_9c-mulu-23, level: '2'}
-  - {type: 其他, offset: 4323, content: 鑒空寧禪師像贊, id: KR6q0226_J_9c-mulu-24, level: '2'}
-  - {type: 其他, offset: 4365, content: 衍如禪兄像贊, id: KR6q0226_J_9c-mulu-25, level: '2'}
-  - {type: 其他, offset: 4411, content: 覺空老尊宿像贊, id: KR6q0226_J_9c-mulu-26, level: '2'}
-  - {type: 其他, offset: 4474, content: 宣聖像贊, id: KR6q0226_J_9c-mulu-27, level: '2'}
-  - {type: 其他, offset: 4552, content: 趙十五像贊, id: KR6q0226_J_9c-mulu-28, level: '2'}
-  - {type: 其他, offset: 4647, content: 沈母金太孺人往生贊, id: KR6q0226_J_9c-mulu-29, level: '2'}
-  - {type: 其他, offset: 4936, content: 沈翼薇趺坐圖贊, id: KR6q0226_J_9c-mulu-30, level: '2'}
-  - {type: 其他, offset: 5036, content: 譚埽菴居士像贊, id: KR6q0226_J_9c-mulu-31, level: '2'}
-  - {type: 其他, offset: 5115, content: 陳旻昭居士像贊, id: KR6q0226_J_9c-mulu-32, level: '2'}
-  - {type: 其他, offset: 5181, content: 張玄超像贊, id: KR6q0226_J_9c-mulu-33, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 贊一, id: KR6q0226_J_9c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2, content: 釋迦牟尼佛像贊二首, id: KR6q0226_J_9c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 75, content: 阿彌陀佛像贊九首, id: KR6q0226_J_9c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 644, content: 一佛二菩薩像贊二首, id: KR6q0226_J_9c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 889, content: 三大士像贊, id: KR6q0226_J_9c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 949, content: 地藏慈尊像贊五首, id: KR6q0226_J_9c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1215, content: 普賢願王像贊二首, id: KR6q0226_J_9c-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1303, content: 文殊師利法王子贊二首, id: KR6q0226_J_9c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1423, content: 普門大士像贊二十四首, id: KR6q0226_J_9c-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2579, content: 阿羅漢像贊二首, id: KR6q0226_J_9c-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2665, content: 布袋和尚像贊三首, id: KR6q0226_J_9c-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2796, content: 寒山拾得子像贊三首, id: KR6q0226_J_9c-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2941, content: 達磨大師像贊五首, id: KR6q0226_J_9c-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3220, content: 幽溪開山始祖融禪師像贊, id: KR6q0226_J_9c-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3296, content: 四明尊者法智大師像贊, id: KR6q0226_J_9c-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3406, content: 紫柏尊者達大師像贊二首, id: KR6q0226_J_9c-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3535, content: 憨山師翁清大師像贊三首, id: KR6q0226_J_9c-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3736, content: 雪浪大師贊, id: KR6q0226_J_9c-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3771, content: 雲棲和尚蓮大師像贊三首, id: KR6q0226_J_9c-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3983, content: 博山無異師伯像贊二首, id: KR6q0226_J_9c-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4116, content: 靈隱兄像贊, id: KR6q0226_J_9c-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4173, content: 誦帚律師像贊, id: KR6q0226_J_9c-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4225, content: 雪航法主像贊二首, id: KR6q0226_J_9c-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4323, content: 鑒空寧禪師像贊, id: KR6q0226_J_9c-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4365, content: 衍如禪兄像贊, id: KR6q0226_J_9c-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4411, content: 覺空老尊宿像贊, id: KR6q0226_J_9c-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4474, content: 宣聖像贊, id: KR6q0226_J_9c-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4552, content: 趙十五像贊, id: KR6q0226_J_9c-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4647, content: 沈母金太孺人往生贊, id: KR6q0226_J_9c-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4936, content: 沈翼薇趺坐圖贊, id: KR6q0226_J_9c-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5036, content: 譚埽菴居士像贊, id: KR6q0226_J_9c-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5115, content: 陳旻昭居士像贊, id: KR6q0226_J_9c-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5181, content: 張玄超像贊, id: KR6q0226_J_9c-mulu-33, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5214, content: 靈峰蕅益大師宗論卷第九之三, id: KR6q0226_J_9c-juan-end, juan_n: 9c, jhead: 靈峰蕅益大師宗論卷第九之三}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -50,4 +50,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:96dacb77503801e7a27495574fdbdbdb7256247b90d2330409cdc9ca4f0b4d7d
+hash: sha256:7975eded60bce77968b9bda7cef43c830d3d220048ed5b03e8a3831483468a79

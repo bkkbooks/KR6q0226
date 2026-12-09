@@ -8,17 +8,17 @@ body:
   hash: sha256:294a22751e5d9dafd41f8f48871d46fa1e0d595c713e9629d2ebb683af54c331
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第四之一, id: KR6q0226_J_4a-juan-start, juan_n: 4a, jhead: 靈峰蕅益大師宗論卷第四之一}
-  - {type: 其他, offset: 8, content: 普說, id: KR6q0226_J_4a-mulu-1, level: '1'}
-  - {type: 其他, offset: 10, content: 祖堂幽棲寺丁亥除夕普說, id: KR6q0226_J_4a-mulu-2, level: '2'}
-  - {type: 其他, offset: 797, content: 歙西豐南仁義院普說, id: KR6q0226_J_4a-mulu-3, level: '2'}
-  - {type: 其他, offset: 2633, content: 歙浦天馬院普說, id: KR6q0226_J_4a-mulu-4, level: '2'}
-  - {type: 其他, offset: 3787, content: 茶話, id: KR6q0226_J_4a-mulu-5, level: '1'}
-  - {type: 其他, offset: 3789, content: 荅卓左車茶話, id: KR6q0226_J_4a-mulu-6, level: '2'}
-  - {type: 其他, offset: 4454, content: 示念佛法門, id: KR6q0226_J_4a-mulu-7, level: '2'}
-  - {type: 其他, offset: 5052, content: 示念佛三昧, id: KR6q0226_J_4a-mulu-8, level: '2'}
-  - {type: 其他, offset: 5868, content: 除夕荅問, id: KR6q0226_J_4a-mulu-9, level: '2'}
-  - {type: 其他, offset: 6889, content: 為大冶, id: KR6q0226_J_4a-mulu-10, level: '2'}
-  - {type: 其他, offset: 7492, content: 辛卯除夕茶話, id: KR6q0226_J_4a-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 普說, id: KR6q0226_J_4a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10, content: 祖堂幽棲寺丁亥除夕普說, id: KR6q0226_J_4a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 797, content: 歙西豐南仁義院普說, id: KR6q0226_J_4a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2633, content: 歙浦天馬院普說, id: KR6q0226_J_4a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3787, content: 茶話, id: KR6q0226_J_4a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3789, content: 荅卓左車茶話, id: KR6q0226_J_4a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4454, content: 示念佛法門, id: KR6q0226_J_4a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5052, content: 示念佛三昧, id: KR6q0226_J_4a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5868, content: 除夕荅問, id: KR6q0226_J_4a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6889, content: 為大冶, id: KR6q0226_J_4a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7492, content: 辛卯除夕茶話, id: KR6q0226_J_4a-mulu-11, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7854, content: 靈峰蕅益大師宗論卷第四之一, id: KR6q0226_J_4a-juan-end, juan_n: 4a, jhead: 靈峰蕅益大師宗論卷第四之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -28,4 +28,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:43e2e32d34a926fdf2eac619df1e8aa33e641c0def77ffb9dfcd26d9501a17c5
+hash: sha256:6560b45252bec51c4f08ef50970368f23fb581616aa2ad536718baa49289d97d

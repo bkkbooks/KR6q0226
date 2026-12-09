@@ -8,26 +8,26 @@ body:
   hash: sha256:e7e8d68facd73967e709548ceff2cfc242ff275aec76e29bb2f0fe480670a012
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第七之三, id: KR6q0226_J_7c-juan-start, juan_n: 7c, jhead: 靈峰蕅益大師宗論卷第七之三}
-  - {type: 其他, offset: 0, content: 疏一, id: KR6q0226_J_7c-mulu-1, level: '1'}
-  - {type: 其他, offset: 2, content: 化持滅定業真言一世界數莊嚴地藏聖像疏, id: KR6q0226_J_7c-mulu-2, level: '2'}
-  - {type: 其他, offset: 346, content: 造毘盧佛像疏, id: KR6q0226_J_7c-mulu-3, level: '2'}
-  - {type: 其他, offset: 532, content: 寫書本大藏疏, id: KR6q0226_J_7c-mulu-4, level: '2'}
-  - {type: 其他, offset: 935, content: 刺血書華嚴經疏, id: KR6q0226_J_7c-mulu-5, level: '2'}
-  - {type: 其他, offset: 1198, content: 永慶寺平治道塗疏, id: KR6q0226_J_7c-mulu-6, level: '2'}
-  - {type: 其他, offset: 1400, content: 靈巖寺請藏經疏, id: KR6q0226_J_7c-mulu-7, level: '2'}
-  - {type: 其他, offset: 1711, content: 化念阿彌陀佛同生淨土疏, id: KR6q0226_J_7c-mulu-8, level: '2'}
-  - {type: 其他, offset: 2199, content: 象巖禪人化齋十萬八千僧疏, id: KR6q0226_J_7c-mulu-9, level: '2'}
-  - {type: 其他, offset: 2692, content: 募刻校正梵本諸大乘經疏, id: KR6q0226_J_7c-mulu-10, level: '2'}
-  - {type: 其他, offset: 3004, content: 化鐵地藏疏, id: KR6q0226_J_7c-mulu-11, level: '2'}
-  - {type: 其他, offset: 3208, content: 五蘊禪人掩關化供給疏, id: KR6q0226_J_7c-mulu-12, level: '2'}
-  - {type: 其他, offset: 3355, content: 涵白關主禮懺持咒募長生供米疏, id: KR6q0226_J_7c-mulu-13, level: '2'}
-  - {type: 其他, offset: 3662, content: 玄素開士結茅修止觀助緣疏, id: KR6q0226_J_7c-mulu-14, level: '2'}
-  - {type: 其他, offset: 4237, content: 刻占察行法助緣疏, id: KR6q0226_J_7c-mulu-15, level: '2'}
-  - {type: 其他, offset: 4830, content: 萬缽緣疏, id: KR6q0226_J_7c-mulu-16, level: '2'}
-  - {type: 其他, offset: 5472, content: 蘊空精舍募建華嚴閣疏, id: KR6q0226_J_7c-mulu-17, level: '2'}
-  - {type: 其他, offset: 5759, content: 海燈油疏, id: KR6q0226_J_7c-mulu-18, level: '2'}
-  - {type: 其他, offset: 5997, content: 九華芙蓉閣建華嚴期疏, id: KR6q0226_J_7c-mulu-19, level: '2'}
-  - {type: 其他, offset: 6459, content: 九華山營建眾僧塔疏, id: KR6q0226_J_7c-mulu-20, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 疏一, id: KR6q0226_J_7c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2, content: 化持滅定業真言一世界數莊嚴地藏聖像疏, id: KR6q0226_J_7c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 346, content: 造毘盧佛像疏, id: KR6q0226_J_7c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 532, content: 寫書本大藏疏, id: KR6q0226_J_7c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 935, content: 刺血書華嚴經疏, id: KR6q0226_J_7c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1198, content: 永慶寺平治道塗疏, id: KR6q0226_J_7c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1400, content: 靈巖寺請藏經疏, id: KR6q0226_J_7c-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1711, content: 化念阿彌陀佛同生淨土疏, id: KR6q0226_J_7c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2199, content: 象巖禪人化齋十萬八千僧疏, id: KR6q0226_J_7c-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2692, content: 募刻校正梵本諸大乘經疏, id: KR6q0226_J_7c-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3004, content: 化鐵地藏疏, id: KR6q0226_J_7c-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3208, content: 五蘊禪人掩關化供給疏, id: KR6q0226_J_7c-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3355, content: 涵白關主禮懺持咒募長生供米疏, id: KR6q0226_J_7c-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3662, content: 玄素開士結茅修止觀助緣疏, id: KR6q0226_J_7c-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4237, content: 刻占察行法助緣疏, id: KR6q0226_J_7c-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4830, content: 萬缽緣疏, id: KR6q0226_J_7c-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5472, content: 蘊空精舍募建華嚴閣疏, id: KR6q0226_J_7c-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5759, content: 海燈油疏, id: KR6q0226_J_7c-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5997, content: 九華芙蓉閣建華嚴期疏, id: KR6q0226_J_7c-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6459, content: 九華山營建眾僧塔疏, id: KR6q0226_J_7c-mulu-20, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6774, content: 靈峰蕅益大師宗論卷第七之三, id: KR6q0226_J_7c-juan-end, juan_n: 7c, jhead: 靈峰蕅益大師宗論卷第七之三}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -37,4 +37,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:785183ab33b55313111ff0e9e50800e141dea5c557ed53dd1860bc028fe487c1
+hash: sha256:2728e412c7ef422889db9d901444f9d799ddcdc28d1c5584038047b71e3ba755

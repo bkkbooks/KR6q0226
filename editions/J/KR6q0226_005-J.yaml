@@ -8,17 +8,17 @@ body:
   hash: sha256:f03601ff86d327892d6cac83ac8103ce13820f225b110efcfd8b5429dfa69229
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第一之四, id: KR6q0226_J_1d-juan-start, juan_n: 1d, jhead: 靈峰蕅益大師宗論卷第一之四}
-  - {type: 其他, offset: 0, content: 願文四, id: KR6q0226_J_1d-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 鐵佛寺禮懺文, id: KR6q0226_J_1d-mulu-2, level: '2'}
-  - {type: 其他, offset: 332, content: 甲申七月三十日願文, id: KR6q0226_J_1d-mulu-3, level: '2'}
-  - {type: 其他, offset: 709, content: 佛菩薩上座懺願文, id: KR6q0226_J_1d-mulu-4, level: '2'}
-  - {type: 其他, offset: 1274, content: 大悲行法道場願文, id: KR6q0226_J_1d-mulu-5, level: '2'}
-  - {type: 其他, offset: 1838, content: 禮千佛告文, id: KR6q0226_J_1d-mulu-6, level: '2'}
-  - {type: 其他, offset: 2219, content: 祖堂結大悲壇懺文, id: KR6q0226_J_1d-mulu-7, level: '2'}
-  - {type: 其他, offset: 3174, content: 占察行法願文, id: KR6q0226_J_1d-mulu-8, level: '2'}
-  - {type: 其他, offset: 3611, content: 大悲壇前願文, id: KR6q0226_J_1d-mulu-9, level: '2'}
-  - {type: 其他, offset: 4065, content: 閱藏畢願文, id: KR6q0226_J_1d-mulu-10, level: '2'}
-  - {type: 其他, offset: 4801, content: 大病中啟建淨社願文, id: KR6q0226_J_1d-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 願文四, id: KR6q0226_J_1d-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 鐵佛寺禮懺文, id: KR6q0226_J_1d-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 332, content: 甲申七月三十日願文, id: KR6q0226_J_1d-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 709, content: 佛菩薩上座懺願文, id: KR6q0226_J_1d-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1274, content: 大悲行法道場願文, id: KR6q0226_J_1d-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1838, content: 禮千佛告文, id: KR6q0226_J_1d-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2219, content: 祖堂結大悲壇懺文, id: KR6q0226_J_1d-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3174, content: 占察行法願文, id: KR6q0226_J_1d-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3611, content: 大悲壇前願文, id: KR6q0226_J_1d-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4065, content: 閱藏畢願文, id: KR6q0226_J_1d-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4801, content: 大病中啟建淨社願文, id: KR6q0226_J_1d-mulu-11, level: '2', mulu_type: 其他}
 metadata:
   title: 靈峰蕅益大師宗論
   edition:
@@ -27,4 +27,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:6a4bd9fb7a08e12ef65dd59990bc25c3673f31c6ce2281e9c405c4fb6d68708a
+hash: sha256:c8dd3857ec28ed9027d1bc2115d9b3dec032059c5d1364caec0ea64b19f9ef90

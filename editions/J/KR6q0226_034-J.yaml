@@ -8,16 +8,16 @@ body:
   hash: sha256:e525fc2c758d43843909070ec964dbc6775d80bb0d624b4f80b7aa6ef5f49d5e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第九之四, id: KR6q0226_J_9d-juan-start, juan_n: 9d, jhead: 靈峰蕅益大師宗論卷第九之四}
-  - {type: 其他, offset: 0, content: 贊二, id: KR6q0226_J_9d-mulu-1, level: '1'}
-  - {type: 其他, offset: 2, content: 阿彌陀經塔贊, id: KR6q0226_J_9d-mulu-2, level: '2'}
-  - {type: 其他, offset: 192, content: 血書華嚴經贊二首, id: KR6q0226_J_9d-mulu-3, level: '2'}
-  - {type: 其他, offset: 300, content: 涵初開士持法華經贊, id: KR6q0226_J_9d-mulu-4, level: '2'}
-  - {type: 其他, offset: 437, content: 雨白開士血書華嚴經贊, id: KR6q0226_J_9d-mulu-5, level: '2'}
-  - {type: 其他, offset: 585, content: 恆生法主血書法華經讚, id: KR6q0226_J_9d-mulu-6, level: '2'}
-  - {type: 其他, offset: 1008, content: 卓無量普觀圖贊, id: KR6q0226_J_9d-mulu-7, level: '2'}
-  - {type: 其他, offset: 1051, content: 西齋淨土詩贊, id: KR6q0226_J_9d-mulu-8, level: '2'}
-  - {type: 其他, offset: 1155, content: 十八祖像贊并序略, id: KR6q0226_J_9d-mulu-9, level: '2'}
-  - {type: 其他, offset: 5695, content: 自像贊三十三首, id: KR6q0226_J_9d-mulu-10, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 贊二, id: KR6q0226_J_9d-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2, content: 阿彌陀經塔贊, id: KR6q0226_J_9d-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 192, content: 血書華嚴經贊二首, id: KR6q0226_J_9d-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 300, content: 涵初開士持法華經贊, id: KR6q0226_J_9d-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 437, content: 雨白開士血書華嚴經贊, id: KR6q0226_J_9d-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 585, content: 恆生法主血書法華經讚, id: KR6q0226_J_9d-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1008, content: 卓無量普觀圖贊, id: KR6q0226_J_9d-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1051, content: 西齋淨土詩贊, id: KR6q0226_J_9d-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1155, content: 十八祖像贊并序略, id: KR6q0226_J_9d-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5695, content: 自像贊三十三首, id: KR6q0226_J_9d-mulu-10, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8381, content: 靈峰蕅益大師宗論卷第九之四, id: KR6q0226_J_9d-juan-end, juan_n: 9d, jhead: 靈峰蕅益大師宗論卷第九之四}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -27,4 +27,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:326b4b6a9f7924db434e31cad2120b696c8e94ec0fab2de8b8e8a9da5d61e0b4
+hash: sha256:9fe8945565d82a70be7cfcb4170cd95e48a8e7603c422cd31edeb08d9896f515

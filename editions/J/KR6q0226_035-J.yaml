@@ -8,57 +8,57 @@ body:
   hash: sha256:c1cbc9f2c275a4df85db015956fff80b6097635fbdcfe9123ae8955d1631093d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第十之一, id: KR6q0226_J_10a-juan-start, juan_n: 10a, jhead: 靈峰蕅益大師宗論卷第十之一}
-  - {type: 其他, offset: 8, content: 詩偈一, id: KR6q0226_J_10a-mulu-1, level: '1'}
-  - {type: 其他, offset: 11, content: 將出家與叔氏言別, id: KR6q0226_J_10a-mulu-2, level: '2'}
-  - {type: 其他, offset: 39, content: 一筆句, id: KR6q0226_J_10a-mulu-3, level: '2'}
-  - {type: 其他, offset: 92, content: 乙丑翻一筆句, id: KR6q0226_J_10a-mulu-4, level: '2'}
-  - {type: 其他, offset: 148, content: 結制, id: KR6q0226_J_10a-mulu-5, level: '2'}
-  - {type: 其他, offset: 206, content: 解制, id: KR6q0226_J_10a-mulu-6, level: '2'}
-  - {type: 其他, offset: 278, content: 丙寅季夏先慈捐世賦四念處以寫哀, id: KR6q0226_J_10a-mulu-7, level: '2'}
-  - {type: 其他, offset: 509, content: 解制自弔示諸友, id: KR6q0226_J_10a-mulu-8, level: '2'}
-  - {type: 其他, offset: 616, content: 戊辰春刺舌端血留別諸友八偈之二, id: KR6q0226_J_10a-mulu-9, level: '2'}
-  - {type: 其他, offset: 671, content: 壽兄得廣參博訪鬮賦贈, id: KR6q0226_J_10a-mulu-10, level: '2'}
-  - {type: 其他, offset: 771, content: 和歸一籌兄, id: KR6q0226_J_10a-mulu-11, level: '2'}
-  - {type: 其他, offset: 804, content: 惺谷壽得出家鬮，將往博山薙髮二首, id: KR6q0226_J_10a-mulu-12, level: '2'}
-  - {type: 其他, offset: 931, content: 次惠安, id: KR6q0226_J_10a-mulu-13, level: '2'}
-  - {type: 其他, offset: 962, content: 曹溪行呈無異禪師, id: KR6q0226_J_10a-mulu-14, level: '2'}
-  - {type: 其他, offset: 1386, content: 贈壁如兄掩關用博山原韻, id: KR6q0226_J_10a-mulu-15, level: '2'}
-  - {type: 其他, offset: 1425, content: 贈戒珠, id: KR6q0226_J_10a-mulu-16, level: '2'}
-  - {type: 其他, offset: 1492, content: 攝山, id: KR6q0226_J_10a-mulu-17, level: '2'}
-  - {type: 其他, offset: 1514, content: 贈澹居大德血書華嚴經, id: KR6q0226_J_10a-mulu-18, level: '2'}
-  - {type: 其他, offset: 1552, content: 警邃徵, id: KR6q0226_J_10a-mulu-19, level: '2'}
-  - {type: 其他, offset: 1595, content: 淨土偈十四首, id: KR6q0226_J_10a-mulu-20, level: '2'}
-  - {type: 其他, offset: 2060, content: 和不我, id: KR6q0226_J_10a-mulu-21, level: '2'}
-  - {type: 其他, offset: 2091, content: 示智恆字鑑如, id: KR6q0226_J_10a-mulu-22, level: '2'}
-  - {type: 其他, offset: 2137, content: 示用恆薙髮, id: KR6q0226_J_10a-mulu-23, level: '2'}
-  - {type: 其他, offset: 2170, content: 示寶所, id: KR6q0226_J_10a-mulu-24, level: '2'}
-  - {type: 其他, offset: 2253, content: 過檇李東塔見人上堂有感二首, id: KR6q0226_J_10a-mulu-25, level: '2'}
-  - {type: 其他, offset: 2350, content: 己巳再閱律藏示歸一諸兄二偈, id: KR6q0226_J_10a-mulu-26, level: '2'}
-  - {type: 其他, offset: 2443, content: 贈參己, id: KR6q0226_J_10a-mulu-27, level: '2'}
-  - {type: 其他, offset: 2523, content: 贈若雲, id: KR6q0226_J_10a-mulu-28, level: '2'}
-  - {type: 其他, offset: 2566, content: 警壽兄, id: KR6q0226_J_10a-mulu-29, level: '2'}
-  - {type: 其他, offset: 2633, content: 割股救惺谷兄, id: KR6q0226_J_10a-mulu-30, level: '2'}
-  - {type: 其他, offset: 2667, content: 荅初平發願偈, id: KR6q0226_J_10a-mulu-31, level: '2'}
-  - {type: 其他, offset: 2913, content: 示初平發心, id: KR6q0226_J_10a-mulu-32, level: '2'}
-  - {type: 其他, offset: 2988, content: 聞謗, id: KR6q0226_J_10a-mulu-33, level: '2'}
-  - {type: 其他, offset: 3186, content: 輓惺谷壽兄, id: KR6q0226_J_10a-mulu-34, level: '2'}
-  - {type: 其他, offset: 3247, content: 示存朴, id: KR6q0226_J_10a-mulu-35, level: '2'}
-  - {type: 其他, offset: 3320, content: 示諸四完, id: KR6q0226_J_10a-mulu-36, level: '2'}
-  - {type: 其他, offset: 3380, content: 示涵宏, id: KR6q0226_J_10a-mulu-37, level: '2'}
-  - {type: 其他, offset: 3463, content: 警初平, id: KR6q0226_J_10a-mulu-38, level: '2'}
-  - {type: 其他, offset: 3522, content: 山中三首, id: KR6q0226_J_10a-mulu-39, level: '2'}
-  - {type: 其他, offset: 3646, content: 哭慧濟示權律主, id: KR6q0226_J_10a-mulu-40, level: '2'}
-  - {type: 其他, offset: 3693, content: 托缽有懷, id: KR6q0226_J_10a-mulu-41, level: '2'}
-  - {type: 其他, offset: 3737, content: 卜居十八事, id: KR6q0226_J_10a-mulu-42, level: '2'}
-  - {type: 其他, offset: 4164, content: 法臣歌為聞道侍者, id: KR6q0226_J_10a-mulu-43, level: '2'}
-  - {type: 其他, offset: 4324, content: 示戒明, id: KR6q0226_J_10a-mulu-44, level: '2'}
-  - {type: 其他, offset: 4387, content: 胡勞歎, id: KR6q0226_J_10a-mulu-45, level: '2'}
-  - {type: 其他, offset: 4500, content: 病中寫懷十偈, id: KR6q0226_J_10a-mulu-46, level: '2'}
-  - {type: 其他, offset: 4786, content: 題夏貞婦卷, id: KR6q0226_J_10a-mulu-47, level: '2'}
-  - {type: 其他, offset: 4876, content: 懷魯仲連, id: KR6q0226_J_10a-mulu-48, level: '2'}
-  - {type: 其他, offset: 4950, content: 示費敬齋, id: KR6q0226_J_10a-mulu-49, level: '2'}
-  - {type: 其他, offset: 5025, content: 別友, id: KR6q0226_J_10a-mulu-50, level: '2'}
-  - {type: 其他, offset: 5083, content: 入山二偈, id: KR6q0226_J_10a-mulu-51, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 詩偈一, id: KR6q0226_J_10a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11, content: 將出家與叔氏言別, id: KR6q0226_J_10a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 39, content: 一筆句, id: KR6q0226_J_10a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 92, content: 乙丑翻一筆句, id: KR6q0226_J_10a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 148, content: 結制, id: KR6q0226_J_10a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 206, content: 解制, id: KR6q0226_J_10a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 278, content: 丙寅季夏先慈捐世賦四念處以寫哀, id: KR6q0226_J_10a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 509, content: 解制自弔示諸友, id: KR6q0226_J_10a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 616, content: 戊辰春刺舌端血留別諸友八偈之二, id: KR6q0226_J_10a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 671, content: 壽兄得廣參博訪鬮賦贈, id: KR6q0226_J_10a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 771, content: 和歸一籌兄, id: KR6q0226_J_10a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 804, content: 惺谷壽得出家鬮，將往博山薙髮二首, id: KR6q0226_J_10a-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 931, content: 次惠安, id: KR6q0226_J_10a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 962, content: 曹溪行呈無異禪師, id: KR6q0226_J_10a-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1386, content: 贈壁如兄掩關用博山原韻, id: KR6q0226_J_10a-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1425, content: 贈戒珠, id: KR6q0226_J_10a-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1492, content: 攝山, id: KR6q0226_J_10a-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1514, content: 贈澹居大德血書華嚴經, id: KR6q0226_J_10a-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1552, content: 警邃徵, id: KR6q0226_J_10a-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1595, content: 淨土偈十四首, id: KR6q0226_J_10a-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2060, content: 和不我, id: KR6q0226_J_10a-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2091, content: 示智恆字鑑如, id: KR6q0226_J_10a-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2137, content: 示用恆薙髮, id: KR6q0226_J_10a-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2170, content: 示寶所, id: KR6q0226_J_10a-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2253, content: 過檇李東塔見人上堂有感二首, id: KR6q0226_J_10a-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2350, content: 己巳再閱律藏示歸一諸兄二偈, id: KR6q0226_J_10a-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2443, content: 贈參己, id: KR6q0226_J_10a-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2523, content: 贈若雲, id: KR6q0226_J_10a-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2566, content: 警壽兄, id: KR6q0226_J_10a-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2633, content: 割股救惺谷兄, id: KR6q0226_J_10a-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2667, content: 荅初平發願偈, id: KR6q0226_J_10a-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2913, content: 示初平發心, id: KR6q0226_J_10a-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2988, content: 聞謗, id: KR6q0226_J_10a-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3186, content: 輓惺谷壽兄, id: KR6q0226_J_10a-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3247, content: 示存朴, id: KR6q0226_J_10a-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3320, content: 示諸四完, id: KR6q0226_J_10a-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3380, content: 示涵宏, id: KR6q0226_J_10a-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3463, content: 警初平, id: KR6q0226_J_10a-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3522, content: 山中三首, id: KR6q0226_J_10a-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3646, content: 哭慧濟示權律主, id: KR6q0226_J_10a-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3693, content: 托缽有懷, id: KR6q0226_J_10a-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3737, content: 卜居十八事, id: KR6q0226_J_10a-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4164, content: 法臣歌為聞道侍者, id: KR6q0226_J_10a-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4324, content: 示戒明, id: KR6q0226_J_10a-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4387, content: 胡勞歎, id: KR6q0226_J_10a-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4500, content: 病中寫懷十偈, id: KR6q0226_J_10a-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4786, content: 題夏貞婦卷, id: KR6q0226_J_10a-mulu-47, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4876, content: 懷魯仲連, id: KR6q0226_J_10a-mulu-48, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4950, content: 示費敬齋, id: KR6q0226_J_10a-mulu-49, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5025, content: 別友, id: KR6q0226_J_10a-mulu-50, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5083, content: 入山二偈, id: KR6q0226_J_10a-mulu-51, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5143, content: 靈峰蕅益大師宗論卷第十之一, id: KR6q0226_J_10a-juan-end, juan_n: 10a, jhead: 靈峰蕅益大師宗論卷第十之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -68,4 +68,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:b0b28fc9f3d449423353a9ac35c51998153a6d7ca86c329947decea7ac4a3af5
+hash: sha256:0a725488e5b12e20fa8507db8e26de2b94bf26a4c9e8fd895efea56cb0940ba7

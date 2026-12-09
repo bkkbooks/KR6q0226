@@ -8,16 +8,16 @@ body:
   hash: sha256:04e56824550beb77b06d1b15511decaee80e95f5147ebe09f385eefc96c2eeac
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第三之三, id: KR6q0226_J_3c-juan-start, juan_n: 3c, jhead: 靈峰蕅益大師宗論卷第三之三}
-  - {type: 其他, offset: 0, content: 荅問三, id: KR6q0226_J_3c-mulu-1, level: '1'}
-  - {type: 其他, offset: 3, content: 荅大佛頂經二十二問, id: KR6q0226_J_3c-mulu-2, level: '2'}
-  - {type: 其他, offset: 4582, content: 教觀要旨荅問十三則, id: KR6q0226_J_3c-mulu-3, level: '2'}
-  - {type: 其他, offset: 7237, content: 荅徐仲弢問, id: KR6q0226_J_3c-mulu-4, level: '2'}
-  - {type: 其他, offset: 7450, content: 荅何二華問, id: KR6q0226_J_3c-mulu-5, level: '2'}
-  - {type: 其他, offset: 8013, content: 荅比丘戒五問, id: KR6q0226_J_3c-mulu-6, level: '2'}
-  - {type: 其他, offset: 9706, content: 荅唐宜之問書義, id: KR6q0226_J_3c-mulu-7, level: '2'}
-  - {type: 其他, offset: 10863, content: 荅成唯識論十五問, id: KR6q0226_J_3c-mulu-8, level: '2'}
-  - {type: 其他, offset: 11892, content: 荅準提持法三問, id: KR6q0226_J_3c-mulu-9, level: '2'}
-  - {type: 其他, offset: 12313, content: 法華堂第三第四二問并荅, id: KR6q0226_J_3c-mulu-10, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 荅問三, id: KR6q0226_J_3c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3, content: 荅大佛頂經二十二問, id: KR6q0226_J_3c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4582, content: 教觀要旨荅問十三則, id: KR6q0226_J_3c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7237, content: 荅徐仲弢問, id: KR6q0226_J_3c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7450, content: 荅何二華問, id: KR6q0226_J_3c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8013, content: 荅比丘戒五問, id: KR6q0226_J_3c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9706, content: 荅唐宜之問書義, id: KR6q0226_J_3c-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10863, content: 荅成唯識論十五問, id: KR6q0226_J_3c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11892, content: 荅準提持法三問, id: KR6q0226_J_3c-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12313, content: 法華堂第三第四二問并荅, id: KR6q0226_J_3c-mulu-10, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12684, content: 靈峰蕅益大師宗論卷第三之三終, id: KR6q0226_J_3c-juan-end, juan_n: 3c, jhead: 靈峰蕅益大師宗論卷第三之三終}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -27,4 +27,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:ec76ece0573ae28a796d4df8703d609a152bcc6708d1005c63ee0e8ba6212d65
+hash: sha256:491c2e7a276fa78a5dbcc339b2f9ce48a0d4796086400093eed25fc3868dd064

@@ -8,29 +8,29 @@ body:
   hash: sha256:8b0ceeceef0f534c69aff2fc28485fa33a55cf594cae1a5400d41eac13ba5958
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第六之一, id: KR6q0226_J_6a-juan-start, juan_n: 6a, jhead: 靈峰蕅益大師宗論卷第六之一}
-  - {type: 其他, offset: 8, content: 緣起, id: KR6q0226_J_6a-mulu-1, level: '1'}
-  - {type: 其他, offset: 10, content: 毗尼事義集要緣起, id: KR6q0226_J_6a-mulu-2, level: '2'}
-  - {type: 其他, offset: 638, content: 靈峰寺淨業緣起, id: KR6q0226_J_6a-mulu-3, level: '2'}
-  - {type: 其他, offset: 1138, content: 八關戒齋勝會緣起, id: KR6q0226_J_6a-mulu-4, level: '2'}
-  - {type: 其他, offset: 1378, content: 退戒緣起并囑語, id: KR6q0226_J_6a-mulu-5, level: '2'}
-  - {type: 其他, offset: 2514, content: 化持地藏菩薩名號緣起, id: KR6q0226_J_6a-mulu-6, level: '2'}
-  - {type: 其他, offset: 3182, content: 成唯識論觀心法要緣起, id: KR6q0226_J_6a-mulu-7, level: '2'}
-  - {type: 序, offset: 3528, content: 序一, id: KR6q0226_J_6a-mulu-8, level: '1'}
-  - {type: 序, offset: 3530, content: 尚友錄序, id: KR6q0226_J_6a-mulu-9, level: '2'}
-  - {type: 序, offset: 3987, content: 廣孝序, id: KR6q0226_J_6a-mulu-10, level: '2'}
-  - {type: 序, offset: 4484, content: 長干寶塔放光序, id: KR6q0226_J_6a-mulu-11, level: '2'}
-  - {type: 序, offset: 4890, content: 沙彌持犯考序, id: KR6q0226_J_6a-mulu-12, level: '2'}
-  - {type: 序, offset: 5011, content: 大比丘持犯考序, id: KR6q0226_J_6a-mulu-13, level: '2'}
-  - {type: 序, offset: 5198, content: 刻淨土懺序, id: KR6q0226_J_6a-mulu-14, level: '2'}
-  - {type: 序, offset: 5480, content: 雲麓居士持金剛經序, id: KR6q0226_J_6a-mulu-15, level: '2'}
-  - {type: 序, offset: 5669, content: 刻寶王三昧念佛直指序, id: KR6q0226_J_6a-mulu-16, level: '2'}
-  - {type: 序, offset: 5998, content: 印禪人閱台藏序, id: KR6q0226_J_6a-mulu-17, level: '2'}
-  - {type: 序, offset: 6365, content: 寓菴序, id: KR6q0226_J_6a-mulu-18, level: '2'}
-  - {type: 序, offset: 6880, content: 修淨土懺并放生社序, id: KR6q0226_J_6a-mulu-19, level: '2'}
-  - {type: 序, offset: 7931, content: 聞修社序, id: KR6q0226_J_6a-mulu-20, level: '2'}
-  - {type: 序, offset: 8270, content: 淨信堂初集自序, id: KR6q0226_J_6a-mulu-21, level: '2'}
-  - {type: 序, offset: 8412, content: 刻三千有門頌解後序, id: KR6q0226_J_6a-mulu-22, level: '2'}
-  - {type: 序, offset: 8720, content: 四書蕅益解自序, id: KR6q0226_J_6a-mulu-23, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 緣起, id: KR6q0226_J_6a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10, content: 毗尼事義集要緣起, id: KR6q0226_J_6a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 638, content: 靈峰寺淨業緣起, id: KR6q0226_J_6a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1138, content: 八關戒齋勝會緣起, id: KR6q0226_J_6a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1378, content: 退戒緣起并囑語, id: KR6q0226_J_6a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2514, content: 化持地藏菩薩名號緣起, id: KR6q0226_J_6a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3182, content: 成唯識論觀心法要緣起, id: KR6q0226_J_6a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3528, content: 序一, id: KR6q0226_J_6a-mulu-8, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3530, content: 尚友錄序, id: KR6q0226_J_6a-mulu-9, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3987, content: 廣孝序, id: KR6q0226_J_6a-mulu-10, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4484, content: 長干寶塔放光序, id: KR6q0226_J_6a-mulu-11, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4890, content: 沙彌持犯考序, id: KR6q0226_J_6a-mulu-12, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5011, content: 大比丘持犯考序, id: KR6q0226_J_6a-mulu-13, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5198, content: 刻淨土懺序, id: KR6q0226_J_6a-mulu-14, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5480, content: 雲麓居士持金剛經序, id: KR6q0226_J_6a-mulu-15, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5669, content: 刻寶王三昧念佛直指序, id: KR6q0226_J_6a-mulu-16, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5998, content: 印禪人閱台藏序, id: KR6q0226_J_6a-mulu-17, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 6365, content: 寓菴序, id: KR6q0226_J_6a-mulu-18, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 6880, content: 修淨土懺并放生社序, id: KR6q0226_J_6a-mulu-19, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 7931, content: 聞修社序, id: KR6q0226_J_6a-mulu-20, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8270, content: 淨信堂初集自序, id: KR6q0226_J_6a-mulu-21, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8412, content: 刻三千有門頌解後序, id: KR6q0226_J_6a-mulu-22, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8720, content: 四書蕅益解自序, id: KR6q0226_J_6a-mulu-23, level: '2', mulu_type: 序}
   - {type: 'cbeta:juan-end', offset: 9250, content: 靈峰蕅益大師宗論卷第六之一, id: KR6q0226_J_6a-juan-end, juan_n: 6a, jhead: 靈峰蕅益大師宗論卷第六之一}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -40,4 +40,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:806d1b0fe1854a7231554cf51abbb4a681f1e0f0a367893d5e0fec8421d8bd67
+hash: sha256:959e7c7c8e2935cdae0a90b316dc4034873b584ff26fc8b9b1159a7417a3761e

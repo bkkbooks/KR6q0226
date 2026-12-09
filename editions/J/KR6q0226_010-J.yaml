@@ -8,7 +8,7 @@ body:
   hash: sha256:5cf97f3eddb910a0b8db725207b672c88ba01612063dd15f9962c45ff24da7cd
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第二之五, id: KR6q0226_J_2e-juan-start, juan_n: 2e, jhead: 靈峰蕅益大師宗論卷第二之五}
-  - {type: 其他, offset: 0, content: 法語五, id: KR6q0226_J_2e-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 法語五, id: KR6q0226_J_2e-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9963, content: 靈峰蕅益大師宗論卷第二之五, id: KR6q0226_J_2e-juan-end, juan_n: 2e, jhead: 靈峰蕅益大師宗論卷第二之五}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:5a995995dada49700a4feb262f619c6747ed483747d260fb2e602b844f9c979a
+hash: sha256:2df82d1bf4c148509611c90a82697ecdb8a45d96d1b07e9babf7c0e18bbf827d

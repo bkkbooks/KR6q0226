@@ -8,31 +8,31 @@ body:
   hash: sha256:c9d8c17a8186aaad4d597fc7042b53e6c528ce319a408178e9cc45dea90712a6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第六之四, id: KR6q0226_J_6d-juan-start, juan_n: 6d, jhead: 靈峰蕅益大師宗論卷第六之四}
-  - {type: 序, offset: 0, content: 序四, id: KR6q0226_J_6d-mulu-1, level: '1'}
-  - {type: 序, offset: 2, content: 贈劉今度序, id: KR6q0226_J_6d-mulu-2, level: '2'}
-  - {type: 序, offset: 358, content: 贈張興公序, id: KR6q0226_J_6d-mulu-3, level: '2'}
-  - {type: 序, offset: 1081, content: 金剛經偈論疏註序, id: KR6q0226_J_6d-mulu-4, level: '2'}
-  - {type: 序, offset: 1489, content: 金剛般若會義序, id: KR6q0226_J_6d-mulu-5, level: '2'}
-  - {type: 序, offset: 1816, content: 西方合論序, id: KR6q0226_J_6d-mulu-6, level: '2'}
-  - {type: 序, offset: 2255, content: 台宗會義自序, id: KR6q0226_J_6d-mulu-7, level: '2'}
-  - {type: 序, offset: 2781, content: 重治毗尼事義集要自序, id: KR6q0226_J_6d-mulu-8, level: '2'}
-  - {type: 序, offset: 3150, content: 重刻寶王三昧念佛直指序, id: KR6q0226_J_6d-mulu-9, level: '2'}
-  - {type: 序, offset: 3438, content: 偶拈問荅自序, id: KR6q0226_J_6d-mulu-10, level: '2'}
-  - {type: 序, offset: 3742, content: 贈鄭完德念佛序, id: KR6q0226_J_6d-mulu-11, level: '2'}
-  - {type: 序, offset: 4080, content: 鄭千里老居士集序, id: KR6q0226_J_6d-mulu-12, level: '2'}
-  - {type: 序, offset: 4466, content: 江寧紀賬後序, id: KR6q0226_J_6d-mulu-13, level: '2'}
-  - {type: 序, offset: 4800, content: 維摩經提唱略論序, id: KR6q0226_J_6d-mulu-14, level: '2'}
-  - {type: 序, offset: 5227, content: 楞伽義疏後自序, id: KR6q0226_J_6d-mulu-15, level: '2'}
-  - {type: 序, offset: 5469, content: 刻較正大阿彌陀經後序, id: KR6q0226_J_6d-mulu-16, level: '2'}
-  - {type: 序, offset: 5654, content: 合刻彌陀金剛二經序, id: KR6q0226_J_6d-mulu-17, level: '2'}
-  - {type: 序, offset: 5955, content: 鮑性泉天樂鳴空集序, id: KR6q0226_J_6d-mulu-18, level: '2'}
-  - {type: 序, offset: 6399, content: 西有寱餘自序, id: KR6q0226_J_6d-mulu-19, level: '2'}
-  - {type: 序, offset: 6636, content: 選佛譜自序, id: KR6q0226_J_6d-mulu-20, level: '2'}
-  - {type: 序, offset: 7219, content: 裂網疏自序, id: KR6q0226_J_6d-mulu-21, level: '2'}
-  - {type: 序, offset: 8063, content: 幻遊雜集自序, id: KR6q0226_J_6d-mulu-22, level: '2'}
-  - {type: 序, offset: 8175, content: 閱藏知津自序, id: KR6q0226_J_6d-mulu-23, level: '2'}
-  - {type: 序, offset: 8738, content: 法海觀瀾自序, id: KR6q0226_J_6d-mulu-24, level: '2'}
-  - {type: 序, offset: 9903, content: 幻住雜編自序, id: KR6q0226_J_6d-mulu-25, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 序四, id: KR6q0226_J_6d-mulu-1, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2, content: 贈劉今度序, id: KR6q0226_J_6d-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 358, content: 贈張興公序, id: KR6q0226_J_6d-mulu-3, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1081, content: 金剛經偈論疏註序, id: KR6q0226_J_6d-mulu-4, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1489, content: 金剛般若會義序, id: KR6q0226_J_6d-mulu-5, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1816, content: 西方合論序, id: KR6q0226_J_6d-mulu-6, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2255, content: 台宗會義自序, id: KR6q0226_J_6d-mulu-7, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2781, content: 重治毗尼事義集要自序, id: KR6q0226_J_6d-mulu-8, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3150, content: 重刻寶王三昧念佛直指序, id: KR6q0226_J_6d-mulu-9, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3438, content: 偶拈問荅自序, id: KR6q0226_J_6d-mulu-10, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3742, content: 贈鄭完德念佛序, id: KR6q0226_J_6d-mulu-11, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4080, content: 鄭千里老居士集序, id: KR6q0226_J_6d-mulu-12, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4466, content: 江寧紀賬後序, id: KR6q0226_J_6d-mulu-13, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4800, content: 維摩經提唱略論序, id: KR6q0226_J_6d-mulu-14, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5227, content: 楞伽義疏後自序, id: KR6q0226_J_6d-mulu-15, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5469, content: 刻較正大阿彌陀經後序, id: KR6q0226_J_6d-mulu-16, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5654, content: 合刻彌陀金剛二經序, id: KR6q0226_J_6d-mulu-17, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5955, content: 鮑性泉天樂鳴空集序, id: KR6q0226_J_6d-mulu-18, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 6399, content: 西有寱餘自序, id: KR6q0226_J_6d-mulu-19, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 6636, content: 選佛譜自序, id: KR6q0226_J_6d-mulu-20, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 7219, content: 裂網疏自序, id: KR6q0226_J_6d-mulu-21, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8063, content: 幻遊雜集自序, id: KR6q0226_J_6d-mulu-22, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8175, content: 閱藏知津自序, id: KR6q0226_J_6d-mulu-23, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 8738, content: 法海觀瀾自序, id: KR6q0226_J_6d-mulu-24, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 9903, content: 幻住雜編自序, id: KR6q0226_J_6d-mulu-25, level: '2', mulu_type: 序}
   - {type: 'cbeta:juan-end', offset: 10024, content: 靈峰蕅益大師宗論卷第六之四, id: KR6q0226_J_6d-juan-end, juan_n: 6d, jhead: 靈峰蕅益大師宗論卷第六之四}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -42,4 +42,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:dabc98abf26ecac9c9f6eb5f75d795572d3e502ec47b70a3c6115a18f49367a6
+hash: sha256:45e1c7f7f09691618ac659e5bab8d7938501e0e54105da5d222335b651fffa28

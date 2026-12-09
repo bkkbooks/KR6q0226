@@ -8,23 +8,23 @@ body:
   hash: sha256:4e72307a014c102c44f0345f827a0c1c014047ee12aeafefd81dbaf28302edbd
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 靈峰蕅益大師宗論卷第五之三, id: KR6q0226_J_5c-juan-start, juan_n: 5c, jhead: 靈峰蕅益大師宗論卷第五之三}
-  - {type: 其他, offset: 0, content: 論, id: KR6q0226_J_5c-mulu-1, level: '1'}
-  - {type: 其他, offset: 1, content: 參究念佛論, id: KR6q0226_J_5c-mulu-2, level: '2'}
-  - {type: 其他, offset: 1285, content: 慈悲緣苦眾生論, id: KR6q0226_J_5c-mulu-3, level: '2'}
-  - {type: 其他, offset: 1867, content: 非時食戒十大益論, id: KR6q0226_J_5c-mulu-4, level: '2'}
-  - {type: 其他, offset: 2590, content: 念佛即禪觀論, id: KR6q0226_J_5c-mulu-5, level: '2'}
-  - {type: 其他, offset: 3231, content: 辯, id: KR6q0226_J_5c-mulu-6, level: '1'}
-  - {type: 其他, offset: 3232, content: 戒衣辯訛, id: KR6q0226_J_5c-mulu-7, level: '2'}
-  - {type: 其他, offset: 3894, content: 法派稱呼辯, id: KR6q0226_J_5c-mulu-8, level: '2'}
-  - {type: 其他, offset: 4934, content: 議, id: KR6q0226_J_5c-mulu-9, level: '1'}
-  - {type: 其他, offset: 4935, content: 儒釋宗傳竊議, id: KR6q0226_J_5c-mulu-10, level: '2'}
-  - {type: 其他, offset: 6994, content: 記, id: KR6q0226_J_5c-mulu-11, level: '1'}
-  - {type: 其他, offset: 6995, content: 介石居記, id: KR6q0226_J_5c-mulu-12, level: '2'}
-  - {type: 其他, offset: 7276, content: 遊鴛湖寶壽堂記, id: KR6q0226_J_5c-mulu-13, level: '2'}
-  - {type: 其他, offset: 7617, content: 端氏往生記, id: KR6q0226_J_5c-mulu-14, level: '2'}
-  - {type: 其他, offset: 8257, content: 祖堂幽棲禪寺大悲壇記, id: KR6q0226_J_5c-mulu-15, level: '2'}
-  - {type: 其他, offset: 8809, content: 祖堂幽棲禪寺藏經閣記, id: KR6q0226_J_5c-mulu-16, level: '2'}
-  - {type: 其他, offset: 9255, content: 明慶寺重建殿閣碑記, id: KR6q0226_J_5c-mulu-17, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 論, id: KR6q0226_J_5c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1, content: 參究念佛論, id: KR6q0226_J_5c-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1285, content: 慈悲緣苦眾生論, id: KR6q0226_J_5c-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1867, content: 非時食戒十大益論, id: KR6q0226_J_5c-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2590, content: 念佛即禪觀論, id: KR6q0226_J_5c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3231, content: 辯, id: KR6q0226_J_5c-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3232, content: 戒衣辯訛, id: KR6q0226_J_5c-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3894, content: 法派稱呼辯, id: KR6q0226_J_5c-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4934, content: 議, id: KR6q0226_J_5c-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4935, content: 儒釋宗傳竊議, id: KR6q0226_J_5c-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6994, content: 記, id: KR6q0226_J_5c-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6995, content: 介石居記, id: KR6q0226_J_5c-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7276, content: 遊鴛湖寶壽堂記, id: KR6q0226_J_5c-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7617, content: 端氏往生記, id: KR6q0226_J_5c-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8257, content: 祖堂幽棲禪寺大悲壇記, id: KR6q0226_J_5c-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8809, content: 祖堂幽棲禪寺藏經閣記, id: KR6q0226_J_5c-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9255, content: 明慶寺重建殿閣碑記, id: KR6q0226_J_5c-mulu-17, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9720, content: 靈峰蕅益大師宗論卷第五之三終, id: KR6q0226_J_5c-juan-end, juan_n: 5c, jhead: 靈峰蕅益大師宗論卷第五之三終}
 metadata:
   title: 靈峰蕅益大師宗論
@@ -34,4 +34,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J36/J36nB348.xml
     old_id: J36nB348
-hash: sha256:8096d7c186059193d75e3fd96577a79aed2d2fb318af9fbc59d84fe74efcf825
+hash: sha256:3b01635b3960602be395fd2cd4883f76f671b35d7e93cc5b40f87b195d61c891
